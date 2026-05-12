@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>SONGLIN MELAMINEWARE: Premium Wholesale Tableware</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#006d30',
+                        accent: '#10b981',
+                        slate: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                            500: '#64748b',
+                            600: '#475569',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        }
+                    },
+                    spacing: {
+                        'gutter': '24px',
+                        'xl': '80px',
+                    },
+                    fontFamily: {
+                        'display': ['Work Sans', 'sans-serif'],
+                        'body': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-white font-body">
+    <!-- Top Navigation -->
+    <header class="bg-white sticky top-0 z-50 border-b border-slate-200">
+        <div class="flex justify-between items-center w-full px-8 h-20 max-w-7xl mx-auto">
+            <div class="text-xl font-black tracking-tighter text-slate-900 uppercase" data-i18n="brand">SONGLIN
+                MELAMINEWARE</div>
+            <nav class="hidden md:flex space-x-8">
+                <a class="font-bold text-xs text-slate-900 border-b-2 border-slate-900 pb-1 tracking-wider"
+                    href="index.html" data-i18n="home">HOME</a>
+                <a class="font-bold text-xs text-slate-500 hover:text-slate-900 transition-colors tracking-wider"
+                    href="products/index.html" data-i18n="products">PRODUCTS</a>
+                <a class="font-bold text-xs text-slate-500 hover:text-slate-900 transition-colors tracking-wider"
+                    href="certifications/index.html" data-i18n="certifications">CERTIFICATIONS</a>
+                <a class="font-bold text-xs text-slate-500 hover:text-slate-900 transition-colors tracking-wider"
+                    href="about/index.html" data-i18n="about">ABOUT US</a>
+                <a class="font-bold text-xs text-slate-500 hover:text-slate-900 transition-colors tracking-wider"
+                    href="contact/index.html" data-i18n="contact">CONTACT US</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <!-- Search Button -->
+                <button id="searchBtn"
+                    class="material-symbols-outlined text-slate-600 cursor-pointer hover:bg-slate-100 p-2 transition-colors">search</button>
+                <!-- Language Button -->
+                <button id="langBtn"
+                    class="material-symbols-outlined text-slate-600 cursor-pointer hover:bg-slate-100 p-2 transition-colors">language</button>
+                <!-- Request Quote Button -->
+                <button id="quoteBtn"
+                    class="bg-primary text-white px-6 py-3 font-bold text-xs tracking-widest hover:bg-slate-800 transition-colors">REQUEST
+                    QUOTE</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section
+            class="relative min-h-screen bg-gradient-to-br from-primary via-slate-900 to-secondary overflow-hidden">
+            <div class="absolute inset-0">
+                <div
+                    class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.1),transparent_50%)]">
+                </div>
+                <div
+                    class="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,rgba(59,130,246,0.15),transparent_40%)]">
+                </div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-8 h-screen flex items-center">
+                <div class="max-w-2xl">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <span class="bg-secondary text-white px-3 py-1 text-[10px] font-bold tracking-widest">FDA & EEC
+                            CERTIFIED</span>
+                        <span class="bg-white/10 text-white px-3 py-1 text-[10px] font-bold tracking-widest">BPA
+                            FREE</span>
+                    </div>
+                    <h1 class="text-5xl md:text-6xl font-black text-white leading-tight mb-6">
+                        <span data-i18n="hero_title">SONGLIN<br />MELAMINEWARE:<br /><span
+                                class="text-accent">PREMIUM</span><br />WHOLESALE TABLEWARE</span>
+                    </h1>
+                    <p class="text-lg text-slate-300 mb-8 leading-relaxed" data-i18n="hero_desc">
+                        5x More Durable Than Ceramic | FDA/EEC/EN71 Certified | Drop & Heat Resistant
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button
+                            class="bg-white text-primary px-10 py-4 font-bold text-xs tracking-widest hover:bg-slate-100 transition-all">
+                            <a href="products/index.html" data-i18n="view_catalog">VIEW CATALOG</a>
+                        </button>
+                        <button
+                            class="border-2 border-white text-white px-10 py-4 font-bold text-xs tracking-widest hover:bg-white/10 transition-all">
+                            <a href="about/index.html" data-i18n="our_factory">OUR FACTORY</a>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Trust Badges -->
+            <div class="absolute bottom-0 left-0 right-0 bg-white/5 backdrop-blur-md border-t border-white/10 py-6">
+                <div class="max-w-7xl mx-auto px-8 flex flex-wrap justify-center gap-8">
+                    <span class="text-white/80 text-xs font-bold tracking-widest">FDA APPROVED</span>
+                    <span class="text-white/80 text-xs font-bold tracking-widest">EEC CERTIFIED</span>
+                    <span class="text-white/80 text-xs font-bold tracking-widest">EN71 COMPLIANT</span>
+                    <span class="text-white/80 text-xs font-bold tracking-widest">BPA FREE</span>
+                    <span class="text-white/80 text-xs font-bold tracking-widest">DISHWASHER SAFE</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Stats -->
+        <section class="bg-white py-16 border-b border-slate-100">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <span class="text-4xl md:text-5xl font-black text-primary">10+</span>
+                        <p class="text-slate-500 text-sm mt-2">YEARS EXPERIENCE</p>
+                    </div>
+                    <div class="text-center">
+                        <span class="text-4xl md:text-5xl font-black text-primary">50K</span>
+                        <p class="text-slate-500 text-sm mt-2">PRODUCTION CAPACITY</p>
+                    </div>
+                    <div class="text-center">
+                        <span class="text-4xl md:text-5xl font-black text-primary">80+</span>
+                        <p class="text-slate-500 text-sm mt-2">EXPORT COUNTRIES</p>
+                    </div>
+                    <div class="text-center">
+                        <span class="text-4xl md:text-5xl font-black text-primary">24H</span>
+                        <p class="text-slate-500 text-sm mt-2">RESPONSE TIME</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Showcase -->
+        <section class="py-20 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-black text-slate-900 mb-4">PRODUCT CATEGORIES</h2>
+                    <p class="text-slate-500">Explore our comprehensive range of melamine tableware</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Large Tile -->
+                    <div class="md:col-span-2 relative group overflow-hidden aspect-[16/9]">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                            src="ilovepdf_pages-to-jpg/SL202509_page-0006.jpg" alt="Elegant melamine dinner sets" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex flex-col justify-end p-8">
+                            <span class="text-white/60 text-xs font-bold tracking-widest mb-2">FEATURED</span>
+                            <h3 class="text-3xl font-black text-white">DINNER SETS</h3>
+                            <p class="text-white/80 mt-2">Complete collections for luxury hospitality</p>
+                        </div>
+                    </div>
+                    <!-- Small Tile -->
+                    <div class="relative group overflow-hidden aspect-square">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                            src="ilovepdf_pages-to-jpg/SL202509_page-0007.jpg" alt="Melamine bowls collection" />
+                        <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+                            <span class="text-white font-black text-xl tracking-widest">BOWLS</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Category Icons -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+                    <a href="products/index.html"
+                        class="bg-white border border-slate-200 p-6 text-center hover:border-primary transition-colors group">
+                        <span
+                            class="material-symbols-outlined text-4xl text-slate-400 group-hover:text-primary transition-colors">dinner_dining</span>
+                        <h4 class="font-bold text-sm mt-3 text-slate-900">PLATES</h4>
+                    </a>
+                    <a href="products/index.html"
+                        class="bg-white border border-slate-200 p-6 text-center hover:border-primary transition-colors group">
+                        <span
+                            class="material-symbols-outlined text-4xl text-slate-400 group-hover:text-primary transition-colors">coffee</span>
+                        <h4 class="font-bold text-sm mt-3 text-slate-900">CUPS & MUGS</h4>
+                    </a>
+                    <a href="products/index.html"
+                        class="bg-white border border-slate-200 p-6 text-center hover:border-primary transition-colors group">
+                        <span
+                            class="material-symbols-outlined text-4xl text-slate-400 group-hover:text-primary transition-colors">baby</span>
+                        <h4 class="font-bold text-sm mt-3 text-slate-900">KIDS</h4>
+                    </a>
+                    <a href="products/index.html"
+                        class="bg-white border border-slate-200 p-6 text-center hover:border-primary transition-colors group">
+                        <span
+                            class="material-symbols-outlined text-4xl text-slate-400 group-hover:text-primary transition-colors">fork_knife</span>
+                        <h4 class="font-bold text-sm mt-3 text-slate-900">CUTLERY</h4>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hot Sale Products -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12">
+                    <div>
+                        <h2 class="text-3xl font-black text-slate-900 mb-2">HOT SALE PRODUCTS</h2>
+                        <p class="text-slate-500 text-sm tracking-widest uppercase">Proven Performance in Global Markets
+                        </p>
+                    </div>
+                    <a href="products/index.html"
+                        class="font-bold text-sm text-primary border-b border-primary pb-1 hover:text-slate-600 transition-colors mt-4 md:mt-0">VIEW
+                        ALL BESTSELLERS</a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Product 1 -->
+                    <div
+                        class="bg-white border border-slate-200 group overflow-hidden hover:shadow-lg transition-shadow">
+                        <div class="aspect-[4/5] relative overflow-hidden">
+                            <img class="w-full h-full object-cover transition-all duration-500"
+                                src="ilovepdf_pages-to-jpg/SL202509_page-0001.jpg" alt="Premium melamine plate" />
+                            <div
+                                class="absolute top-4 left-4 bg-secondary text-white px-3 py-1 text-[10px] font-bold tracking-widest">
+                                IN STOCK</div>
+                        </div>
+                        <div class="p-5">
+                            <p class="text-slate-400 text-xs font-bold tracking-widest">SKU: SL-0001</p>
+                            <h4 class="text-lg font-bold text-slate-900 mt-2">Round Dinner Plate</h4>
+                            <div class="flex justify-between items-center mt-4">
+                                <span class="text-xs font-bold text-slate-600">MOQ: 500 PCS</span>
+                                <a href="products/detail-songlin.html"
+                                    class="text-xs font-bold text-primary hover:text-slate-600 transition-colors">INQUIRE
+                                    NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div
+                        class="bg-white border border-slate-200 group overflow-hidden hover:shadow-lg transition-shadow">
+                        <div class="aspect-[4/5] relative overflow-hidden">
+                            <img class="w-full h-full object-cover transition-all duration-500"
+                                src="ilovepdf_pages-to-jpg/SL202509_page-0002.jpg" alt="Melamine bowl" />
+                            <div
+                                class="absolute top-4 left-4 bg-primary text-white px-3 py-1 text-[10px] font-bold tracking-widest">
+                                NEW</div>
+                        </div>
+                        <div class="p-5">
+                            <p class="text-slate-400 text-xs font-bold tracking-widest">SKU: KX-8090-DP</p>
+                            <h4 class="text-lg font-bold text-slate-900 mt-2">Deep Rim Cereal Bowl</h4>
+                            <div class="flex justify-between items-center mt-4">
+                                <span class="text-xs font-bold text-slate-600">MOQ: 1000 PCS</span>
+                                <a href="products/detail-songlin.html"
+                                    class="text-xs font-bold text-primary hover:text-slate-600 transition-colors">INQUIRE
+                                    NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div
+                        class="bg-white border border-slate-200 group overflow-hidden hover:shadow-lg transition-shadow">
+                        <div class="aspect-[4/5] relative overflow-hidden">
+                            <img class="w-full h-full object-cover transition-all duration-500"
+                                src="ilovepdf_pages-to-jpg/SL202509_page-0003.jpg" alt="Dinnerware set" />
+                            <div
+                                class="absolute top-4 left-4 bg-secondary text-white px-3 py-1 text-[10px] font-bold tracking-widest">
+                                BEST SELLER</div>
+                        </div>
+                        <div class="p-5">
+                            <p class="text-slate-400 text-xs font-bold tracking-widest">SKU: SL-0003</p>
+                            <h4 class="text-lg font-bold text-slate-900 mt-2">Melamine Dinner Set</h4>
+                            <div class="flex justify-between items-center mt-4">
+                                <span class="text-xs font-bold text-slate-600">MOQ: 200 SETS</span>
+                                <a href="products/detail.html"
+                                    class="text-xs font-bold text-primary hover:text-slate-600 transition-colors">INQUIRE
+                                    NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div
+                        class="bg-white border border-slate-200 group overflow-hidden hover:shadow-lg transition-shadow">
+                        <div class="aspect-[4/5] relative overflow-hidden">
+                            <img class="w-full h-full object-cover transition-all duration-500"
+                                src="ilovepdf_pages-to-jpg/SL202509_page-0004.jpg" alt="Melamine cups" />
+                        </div>
+                        <div class="p-5">
+                            <p class="text-slate-400 text-xs font-bold tracking-widest">SKU: SL-0004</p>
+                            <h4 class="text-lg font-bold text-slate-900 mt-2">Melamine Cups Set</h4>
+                            <div class="flex justify-between items-center mt-4">
+                                <span class="text-xs font-bold text-slate-600">MOQ: 800 PCS</span>
+                                <a href="products/detail-songlin.html"
+                                    class="text-xs font-bold text-primary hover:text-slate-600 transition-colors">INQUIRE
+                                    NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Collections -->
+        <section class="py-20 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-black text-slate-900 mb-4">FEATURED COLLECTIONS</h2>
+                    <p class="text-slate-500">Curated selections from our product catalog</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="relative group overflow-hidden">
+                        <img class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-105"
+                            src="ilovepdf_pages-to-jpg/SL202509_page-0026.jpg" alt="Classic White Collection" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6">
+                            <span class="text-white/60 text-xs font-bold tracking-widest mb-2">CLASSIC SERIES</span>
+                            <h3 class="text-2xl font-black text-white">WHITE DINNERWARE</h3>
+                            <p class="text-white/80 text-sm mt-2">Timeless designs for everyday use</p>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden">
+                        <img class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-105"
+                            src="ilovepdf_pages-to-jpg/SL202509_page-0027.jpg" alt="Premium Black Collection" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6">
+                            <span class="text-white/60 text-xs font-bold tracking-widest mb-2">PREMIUM SERIES</span>
+                            <h3 class="text-2xl font-black text-white">BLACK DINNERWARE</h3>
+                            <p class="text-white/80 text-sm mt-2">Sleek modern design aesthetic</p>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden md:col-span-2 lg:col-span-1">
+                        <img class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-105"
+                            src="ilovepdf_pages-to-jpg/SL202509_page-0028.jpg" alt="Kids Collection" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6">
+                            <span class="text-white/60 text-xs font-bold tracking-widest mb-2">KIDS SERIES</span>
+                            <h3 class="text-2xl font-black text-white">SAFE KIDS SETS</h3>
+                            <p class="text-white/80 text-sm mt-2">EN71 certified safety standards</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Industrial Excellence -->
+        <section class="py-20 bg-slate-900 text-white">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-black mb-4">INDUSTRIAL EXCELLENCE</h2>
+                    <div class="w-20 h-1 bg-accent mx-auto"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <span class="material-symbols-outlined text-3xl">shield</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">EXTREME DURABILITY</h3>
+                        <p class="text-slate-400 text-sm">Drop-resistant design, 5x stronger than ceramic for lower
+                            replacement costs.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <span class="material-symbols-outlined text-3xl">thermostat</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">TEMPERATURE RESISTANT</h3>
+                        <p class="text-slate-400 text-sm">Maintains structural integrity from -30℃ to 120℃ without
+                            leaching.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <span class="material-symbols-outlined text-3xl">check_circle</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">CERTIFIED SAFE</h3>
+                        <p class="text-slate-400 text-sm">Strictly FDA/EEC/EN71 food-safe compliant with regular audits.
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <span class="material-symbols-outlined text-3xl">cleaning_services</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-3">EASY MAINTENANCE</h3>
+                        <p class="text-slate-400 text-sm">High-density surface is dishwasher safe and stain-resistant.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Factory Showcase -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-black text-slate-900 mb-4">MANUFACTURING INFRASTRUCTURE</h2>
+                    <p class="text-slate-500">State-of-the-art production facilities</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="lg:col-span-2 relative overflow-hidden aspect-[16/10] group">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                            src="ilovepdf_pages-to-jpg/SL202509_page-0051.jpg" alt="Factory production line" />
+                        <div class="absolute inset-0 bg-black/40 flex items-end p-6">
+                            <span class="text-white font-bold text-sm tracking-widest">PRIMARY PRODUCTION FLOOR</span>
+                        </div>
+                    </div>
+                    <div class="relative overflow-hidden aspect-square group">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                            src="ilovepdf_pages-to-jpg/SL202509_page-0052.jpg" alt="QC testing lab" />
+                        <div class="absolute inset-0 bg-black/40 flex items-end p-6">
+                            <span class="text-white font-bold text-sm tracking-widest">QC & SAFETY LAB</span>
+                        </div>
+                    </div>
+                    <div class="relative overflow-hidden aspect-square group">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                            src="ilovepdf_pages-to-jpg/SL202509_page-0053.jpg" alt="Logistics warehouse" />
+                        <div class="absolute inset-0 bg-black/40 flex items-end p-6">
+                            <span class="text-white font-bold text-sm tracking-widest">LOGISTICS HUB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bg-slate-900 py-20">
+            <div class="max-w-7xl mx-auto px-8 text-center">
+                <h2 class="text-3xl md:text-4xl font-black text-white mb-4">READY TO UPGRADE YOUR INVENTORY?</h2>
+                <p class="text-slate-300 mb-8">Request a custom quote for bulk orders and international shipping.</p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <button
+                        class="bg-white text-primary px-10 py-4 font-bold text-xs tracking-widest hover:bg-slate-100 transition-all">
+                        <a href="contact/index.html">REQUEST QUOTE</a>
+                    </button>
+                    <a href="SL202509.pdf" target="_blank" download
+                        class="inline-flex items-center border-2 border-white text-white px-10 py-4 font-bold text-xs tracking-widest hover:bg-white/10 transition-all">
+                        <span class="material-symbols-outlined text-sm mr-2">download</span>
+                        DOWNLOAD CATALOG PDF
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-100 py-16">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div>
+                    <div class="text-xl font-black text-slate-900 mb-6">SONGLIN MELAMINEWARE</div>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Leading industrial manufacturer of high-density melamine tableware for global wholesale and
+                        hospitality distribution.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm text-slate-900 mb-6 tracking-wider">PRODUCTS</h4>
+                    <ul class="space-y-3">
+                        <li><a href="products/index.html"
+                                class="text-slate-600 text-sm hover:text-slate-900 transition-colors">Tableware</a></li>
+                        <li><a href="products/index.html"
+                                class="text-slate-600 text-sm hover:text-slate-900 transition-colors">Kids Sets</a></li>
+                        <li><a href="products/index.html"
+                                class="text-slate-600 text-sm hover:text-slate-900 transition-colors">Wholesale</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm text-slate-900 mb-6 tracking-wider">COMPANY</h4>
+                    <ul class="space-y-3">
+                        <li><a href="about/index.html"
+                                class="text-slate-600 text-sm hover:text-slate-900 transition-colors">About Factory</a>
+                        </li>
+                        <li><a href="certifications/index.html"
+                                class="text-slate-600 text-sm hover:text-slate-900 transition-colors">Certifications</a>
+                        </li>
+                        <li><a href="contact/index.html"
+                                class="text-slate-600 text-sm hover:text-slate-900 transition-colors">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-sm text-slate-900 mb-6 tracking-wider">CONTACT</h4>
+                    <div class="space-y-3">
+                        <p class="text-slate-600 text-sm">Dongguan, Guangdong, China</p>
+                        <p class="text-slate-600 text-sm">Tel: +86 769 8888 8888</p>
+                        <p class="text-slate-600 text-sm">Email: sales@songlin.com</p>
+                    </div>
+                    <div class="flex space-x-4 mt-6">
+                        <span
+                            class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer transition-colors">mail</span>
+                        <span
+                            class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer transition-colors">phone</span>
+                        <span
+                            class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer transition-colors">location_on</span>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-slate-200 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-slate-500 text-xs">© 2024 SONGLIN MELAMINEWARE Industrial Co. FDA & EEC Certified.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-slate-500 text-xs hover:text-slate-900 transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-slate-500 text-xs hover:text-slate-900 transition-colors">Terms of
+                        Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Modal -->
+    <div id="searchModal" class="fixed inset-0 bg-black/50 z-50 flex items-center justify-center hidden">
+        <div class="bg-white p-8 w-full max-w-2xl mx-4">
+            <div class="flex items-center justify-between mb-6">
+                <h3 id="searchModalTitle" class="text-xl font-bold text-slate-900">SEARCH PRODUCTS</h3>
+                <button id="closeSearch"
+                    class="material-symbols-outlined text-slate-500 hover:text-slate-900">close</button>
+            </div>
+            <div class="relative">
+                <input type="text" id="searchInput" placeholder="Search by product name, SKU, or category..."
+                    class="w-full px-4 py-4 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" />
+                <button id="searchSubmit"
+                    class="absolute right-2 top-1/2 -translate-y-1/2 bg-primary text-white px-6 py-2 font-bold text-xs tracking-widest hover:bg-slate-800 transition-colors">SEARCH</button>
+            </div>
+            <div id="searchResults" class="mt-6 space-y-3 max-h-64 overflow-y-auto">
+                <!-- Search results will appear here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Language Dropdown -->
+    <div id="langDropdown"
+        class="fixed top-24 right-8 bg-white border border-slate-200 shadow-lg z-50 hidden py-2 min-w-[160px]">
+        <button id="langEn"
+            class="w-full px-4 py-3 text-left text-sm hover:bg-slate-50 transition-colors flex items-center">
+            <span class="w-6 h-6 bg-blue-500 rounded mr-3"></span> English
+        </button>
+        <button id="langZh"
+            class="w-full px-4 py-3 text-left text-sm hover:bg-slate-50 transition-colors flex items-center">
+            <span class="w-6 h-6 bg-red-500 rounded mr-3"></span> 中文
+        </button>
+    </div>
+
+    <!-- Quote Request Modal -->
+    <div id="quoteModal" class="fixed inset-0 bg-black/50 z-50 flex items-center justify-center hidden">
+        <div class="bg-white p-8 w-full max-w-lg mx-4 max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between mb-6">
+                <h3 id="quoteModalTitle" class="text-xl font-bold text-slate-900">REQUEST A QUOTE</h3>
+                <button id="closeQuote"
+                    class="material-symbols-outlined text-slate-500 hover:text-slate-900">close</button>
+            </div>
+            <form id="quoteForm" class="space-y-4">
+                <div>
+                    <label id="labelCompany" class="block text-xs font-bold text-slate-600 mb-2">COMPANY NAME</label>
+                    <input type="text" name="company" required
+                        class="w-full px-4 py-3 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none" />
+                </div>
+                <div>
+                    <label id="labelPerson" class="block text-xs font-bold text-slate-600 mb-2">CONTACT PERSON</label>
+                    <input type="text" name="name" required
+                        class="w-full px-4 py-3 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none" />
+                </div>
+                <div>
+                    <label id="labelEmail" class="block text-xs font-bold text-slate-600 mb-2">EMAIL</label>
+                    <input type="email" name="email" required
+                        class="w-full px-4 py-3 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none" />
+                </div>
+                <div>
+                    <label id="labelPhone" class="block text-xs font-bold text-slate-600 mb-2">PHONE</label>
+                    <input type="tel" name="phone" required
+                        class="w-full px-4 py-3 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none" />
+                </div>
+                <div>
+                    <label id="labelProducts" class="block text-xs font-bold text-slate-600 mb-2">PRODUCTS
+                        INTERESTED</label>
+                    <textarea name="products" rows="3"
+                        placeholder="Please list the products you're interested in (e.g., SL-0001 Round Plate, SL-0002 Deep Bowl)..."
+                        class="w-full px-4 py-3 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none"></textarea>
+                </div>
+                <div>
+                    <label id="labelQuantity" class="block text-xs font-bold text-slate-600 mb-2">ORDER QUANTITY</label>
+                    <input type="number" name="quantity" min="1"
+                        class="w-full px-4 py-3 border border-slate-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none"
+                        placeholder="Estimated quantity" />
+                </div>
+                <button id="quoteSubmitBtn" type="submit"
+                    class="w-full bg-primary text-white py-4 font-bold text-xs tracking-widest hover:bg-slate-800 transition-colors">SUBMIT
+                    REQUEST</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Multi-language translations
+        const translations = {
+            en: {
+                brand: 'SONGLIN MELAMINEWARE',
+                home: 'HOME',
+                products: 'PRODUCTS',
+                certifications: 'CERTIFICATIONS',
+                about: 'ABOUT US',
+                contact: 'CONTACT US',
+                hero_title: 'SONGLIN<br />MELAMINEWARE:<br /><span class="text-accent">PREMIUM</span><br />WHOLESALE TABLEWARE',
+                hero_desc: '5x More Durable Than Ceramic | FDA/EEC/EN71 Certified | Drop & Heat Resistant',
+                view_catalog: 'VIEW CATALOG',
+                our_factory: 'OUR FACTORY',
+                request_quote: 'REQUEST QUOTE',
+                search_placeholder: 'Search by product name, SKU, or category...',
+                search_title: 'SEARCH PRODUCTS',
+                search_button: 'SEARCH',
+                quote_title: 'REQUEST A QUOTE',
+                quote_company: 'COMPANY NAME',
+                quote_person: 'CONTACT PERSON',
+                quote_email: 'EMAIL',
+                quote_phone: 'PHONE',
+                quote_products: 'PRODUCTS INTERESTED',
+                quote_quantity: 'ORDER QUANTITY',
+                quote_submit: 'SUBMIT REQUEST',
+                quote_success: 'Thank you for your quote request! We will contact you within 24 hours.'
+            },
+            zh: {
+                brand: '松林美拉米娜',
+                home: '首页',
+                products: '产品',
+                certifications: '认证',
+                about: '关于我们',
+                contact: '联系我们',
+                hero_title: '松林<br />美拉米娜:<br /><span class="text-accent">高端</span><br />批发餐具',
+                hero_desc: '比陶瓷耐用5倍 | FDA/EEC/EN71认证 | 防坠与耐热',
+                view_catalog: '查看目录',
+                our_factory: '我们的工厂',
+                request_quote: '请求报价',
+                search_placeholder: '按产品名称、SKU或类别搜索...',
+                search_title: '搜索产品',
+                search_button: '搜索',
+                quote_title: '请求报价',
+                quote_company: '公司名称',
+                quote_person: '联系人',
+                quote_email: '邮箱',
+                quote_phone: '电话',
+                quote_products: '感兴趣的产品',
+                quote_quantity: '订购数量',
+                quote_submit: '提交请求',
+                quote_success: '感谢您的报价请求！我们将在24小时内与您联系。'
+            }
+        };
+
+        function setLanguage(lang) {
+            document.documentElement.lang = lang;
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    el.innerHTML = translations[lang][key];
+                }
+            });
+
+            // Update placeholder text
+            const searchInput = document.getElementById('searchInput');
+            if (searchInput) searchInput.placeholder = translations[lang].search_placeholder;
+
+            // Update modal titles and buttons
+            document.getElementById('searchModalTitle').innerHTML = translations[lang].search_title;
+            document.getElementById('searchSubmit').innerHTML = translations[lang].search_button;
+            document.getElementById('quoteModalTitle').innerHTML = translations[lang].quote_title;
+            document.getElementById('quoteBtn').innerHTML = translations[lang].request_quote;
+
+            // Update form labels
+            document.getElementById('labelCompany').innerHTML = translations[lang].quote_company;
+            document.getElementById('labelPerson').innerHTML = translations[lang].quote_person;
+            document.getElementById('labelEmail').innerHTML = translations[lang].quote_email;
+            document.getElementById('labelPhone').innerHTML = translations[lang].quote_phone;
+            document.getElementById('labelProducts').innerHTML = translations[lang].quote_products;
+            document.getElementById('labelQuantity').innerHTML = translations[lang].quote_quantity;
+            document.getElementById('quoteSubmitBtn').innerHTML = translations[lang].quote_submit;
+
+            // Store quote success message
+            window.quoteSuccessMsg = translations[lang].quote_success;
+        }
+
+        // Search functionality
+        const searchBtn = document.getElementById('searchBtn');
+        const searchModal = document.getElementById('searchModal');
+        const closeSearch = document.getElementById('closeSearch');
+        const searchInput = document.getElementById('searchInput');
+        const searchResults = document.getElementById('searchResults');
+        const searchSubmit = document.getElementById('searchSubmit');
+
+        searchBtn.addEventListener('click', () => {
+            searchModal.classList.remove('hidden');
+            searchInput.focus();
+        });
+
+        closeSearch.addEventListener('click', () => {
+            searchModal.classList.add('hidden');
+            searchResults.innerHTML = '';
+            searchInput.value = '';
+        });
+
+        searchModal.addEventListener('click', (e) => {
+            if (e.target === searchModal) {
+                searchModal.classList.add('hidden');
+                searchResults.innerHTML = '';
+                searchInput.value = '';
+            }
+        });
+
+        const productData = [
+            { sku: 'SL-0001', name: 'Round Plate 9"', category: 'PLATES' },
+            { sku: 'SL-0002', name: 'Deep Bowl 6"', category: 'BOWLS' },
+            { sku: 'SL-0003', name: 'Square Plate 8"', category: 'PLATES' },
+            { sku: 'SL-0004', name: 'Shallow Bowl', category: 'BOWLS' },
+            { sku: 'SL-0005', name: 'Salad Bowl', category: 'BOWLS' },
+            { sku: 'SL-0006', name: 'Breakfast Set', category: 'SETS' },
+            { sku: 'SL-0007', name: 'Cake Plate', category: 'PLATES' },
+            { sku: 'SL-0008', name: 'Soup Bowl', category: 'BOWLS' },
+            { sku: 'SL-0011', name: 'Teacup Series', category: 'CUPS' },
+            { sku: 'SL-0012', name: 'Spoon Series', category: 'UTENSILS' },
+            { sku: 'SL-0013', name: 'Coffee Mug', category: 'CUPS' },
+            { sku: 'SL-0028', name: 'Kids Tableware', category: 'KIDS' }
+        ];
+
+        function performSearch() {
+            const query = searchInput.value.toLowerCase().trim();
+            if (!query) {
+                searchResults.innerHTML = '<p class="text-slate-500 text-sm">Please enter a search term</p>';
+                return;
+            }
+
+            const results = productData.filter(p =>
+                p.name.toLowerCase().includes(query) ||
+                p.sku.toLowerCase().includes(query) ||
+                p.category.toLowerCase().includes(query)
+            );
+
+            if (results.length === 0) {
+                searchResults.innerHTML = '<p class="text-slate-500 text-sm">No products found</p>';
+                return;
+            }
+
+            searchResults.innerHTML = results.map(p => `
+                <a href="products/index.html" class="block p-4 border border-slate-200 hover:border-primary hover:bg-slate-50 transition-colors">
+                    <div class="font-bold text-slate-900">${p.name}</div>
+                    <div class="text-xs text-slate-500">${p.category} / ${p.sku}</div>
+                </a>
+            `).join('');
+        }
+
+        searchSubmit.addEventListener('click', performSearch);
+        searchInput.addEventListener('keyup', (e) => {
+            if (e.key === 'Enter') performSearch();
+        });
+
+        // Language functionality
+        const langBtn = document.getElementById('langBtn');
+        const langDropdown = document.getElementById('langDropdown');
+
+        langBtn.addEventListener('click', () => {
+            langDropdown.classList.toggle('hidden');
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!langBtn.contains(e.target) && !langDropdown.contains(e.target)) {
+                langDropdown.classList.add('hidden');
+            }
+        });
+
+        const langEn = document.getElementById('langEn');
+        const langZh = document.getElementById('langZh');
+
+        langEn.addEventListener('click', () => {
+            setLanguage('en');
+            langDropdown.classList.add('hidden');
+        });
+
+        langZh.addEventListener('click', () => {
+            setLanguage('zh');
+            langDropdown.classList.add('hidden');
+        });
+
+        // Quote Request functionality
+        const quoteBtn = document.getElementById('quoteBtn');
+        const quoteModal = document.getElementById('quoteModal');
+        const closeQuote = document.getElementById('closeQuote');
+        const quoteForm = document.getElementById('quoteForm');
+
+        quoteBtn.addEventListener('click', () => {
+            quoteModal.classList.remove('hidden');
+        });
+
+        closeQuote.addEventListener('click', () => {
+            quoteModal.classList.add('hidden');
+            quoteForm.reset();
+        });
+
+        quoteModal.addEventListener('click', (e) => {
+            if (e.target === quoteModal) {
+                quoteModal.classList.add('hidden');
+                quoteForm.reset();
+            }
+        });
+
+        quoteForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert(window.quoteSuccessMsg || 'Thank you for your quote request!');
+            quoteModal.classList.add('hidden');
+            quoteForm.reset();
+        });
+
+        // Initialize with English
+        document.addEventListener('DOMContentLoaded', () => {
+            setLanguage('en');
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#76777d",
+                    "primary-fixed": "#dae2fd",
+                    "surface-container-low": "#f6f3f5",
+                    "on-primary-container": "#7c839b",
+                    "on-surface-variant": "#45464d",
+                    "secondary-fixed-dim": "#79db8d",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#98805d",
+                    "secondary-fixed": "#95f8a7",
+                    "surface-container": "#f0edef",
+                    "on-background": "#1b1b1d",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#007233",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#271901",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "surface": "#fcf8fa",
+                    "primary-container": "#131b2e",
+                    "secondary": "#006d30",
+                    "surface-container-highest": "#e4e2e4",
+                    "on-tertiary-fixed": "#271901",
+                    "primary": "#000000",
+                    "tertiary": "#000000",
+                    "surface-variant": "#e4e2e4",
+                    "tertiary-fixed": "#fcdeb5",
+                    "inverse-surface": "#303032",
+                    "on-error": "#ffffff",
+                    "background": "#fcf8fa",
+                    "secondary-container": "#92f5a4",
+                    "surface-dim": "#dcd9db",
+                    "on-surface": "#1b1b1d",
+                    "on-secondary-fixed-variant": "#005323",
+                    "inverse-primary": "#bec6e0",
+                    "outline-variant": "#c6c6cd",
+                    "on-tertiary-fixed-variant": "#574425",
+                    "surface-container-high": "#eae7e9",
+                    "tertiary-fixed-dim": "#dec29a",
+                    "inverse-on-surface": "#f3f0f2",
+                    "on-secondary-fixed": "#00210a",
+                    "surface-bright": "#fcf8fa",
+                    "primary-fixed-dim": "#bec6e0",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#565e74",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#131b2e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "4px",
+                    "gutter": "24px",
+                    "md": "24px",
+                    "xs": "8px",
+                    "sm": "16px",
+                    "lg": "48px",
+                    "xl": "80px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Work Sans"],
+                    "data-tabular": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-sm": ["Work Sans"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Work Sans"],
+                    "label-caps": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "data-tabular": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["30px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fcf8fa;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 bg-white border-b border-slate-200">
+<div class="flex justify-between items-center w-full px-8 h-20 max-w-7xl mx-auto">
+<div class="text-xl font-black tracking-tighter text-slate-900 uppercase">Kuoxing Melamineware</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-900 border-b-2 border-slate-900 pb-1 font-['Work_Sans'] uppercase tracking-wider text-xs font-semibold" href="#">Products</a>
+<a class="text-slate-500 hover:text-slate-900 transition-all duration-200 font-['Work_Sans'] uppercase tracking-wider text-xs font-semibold" href="#">Certifications</a>
+<a class="text-slate-500 hover:text-slate-900 transition-all duration-200 font-['Work_Sans'] uppercase tracking-wider text-xs font-semibold" href="#">Factory</a>
+<a class="text-slate-500 hover:text-slate-900 transition-all duration-200 font-['Work_Sans'] uppercase tracking-wider text-xs font-semibold" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-900 cursor-pointer p-2 hover:bg-slate-50 rounded-full transition-all">search</span>
+<span class="material-symbols-outlined text-slate-900 cursor-pointer p-2 hover:bg-slate-50 rounded-full transition-all">language</span>
+<button class="bg-primary px-6 py-2.5 text-white font-['Work_Sans'] uppercase tracking-wider text-xs font-bold active:scale-95 transition-transform">Request Quote</button>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-8 py-12">
+<!-- Breadcrumb -->
+<nav class="mb-8 flex items-center gap-2 text-on-surface-variant font-label-caps uppercase">
+<a class="hover:text-primary" href="#">Home</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary" href="#">Products</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary">Dinner Sets</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Left Side: Image Gallery -->
+<div class="lg:col-span-7 space-y-md">
+<div class="aspect-square bg-white border border-outline-variant relative overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="High-resolution commercial photography of a minimalist 24-piece professional melamine dinner set in matte bone white. The plates are stacked neatly on a dark industrial slate surface, highlighting the smooth ceramic-like texture and sharp precision edges. Soft, directional studio lighting creates subtle shadows that emphasize the durable, heavy-duty industrial build. The overall aesthetic is clean, premium, and focused on manufacturing quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuEz5MtYxHT_nCNPtnu-zRQQ6OIkh5VMFcsxqFj-pR9m3-4gVarMVGXaKIf4w-yzc1KokkqLuCNDVaZHNWLo50yBGw6M12jnqx5QMJk3bkmt__h0wVOUSpyFLMBMBkcKoBbnWEHRVfEs1Dyzh4VOaPGQ1jux3VG8fros5ny_ZeYgTvaNQO-20Uh-cXAYDASlk8qQ8MjNsPPEU-1WPOx3x1UyRtKRgcosF-wdA4ECg8SNQbHSo834kQdAgn0OibL_z4DDiU0bLID0E"/>
+<div class="absolute top-4 left-4 bg-secondary text-white px-3 py-1 font-label-caps flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+                        FDA &amp; EEC CERTIFIED
+                    </div>
+</div>
+<div class="grid grid-cols-4 gap-md">
+<div class="aspect-square border-2 border-primary overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Close-up detail of a melamine dinner plate edge, showcasing the high-gloss finish and the weight of the A5 food-grade material. The lighting highlights a smooth, reflective surface that mimics fine porcelain while maintaining industrial durability. The background is a neutral grey factory setting, emphasizing the product's professional-grade origin." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAU-tWACvGhRM2TuQMye22dRXgovQR738Ce6tD9GCNI_BAAo_j7JEL3Oq2Hy2TRbbuBiBWgsxZXvjLLxuEkYS34tSFslfriS6XJnudXNRpIL5uP5GP_e6nXK2mXEZFW-bITzFkqL_8-CCDcZ8nOI-C0DuZu5uLFTF1UbK7DGlTYR9GuKGMx_nShBS6xv63HC8AqU1Ox6O7OuBRYwxdlaaAbkD-C-QKlS_49VymVd-N0P7NWac-ri-T_kne1T4odiaZ5qpdTP7xt4Hg"/>
+</div>
+<div class="aspect-square border border-outline-variant overflow-hidden cursor-pointer hover:border-primary transition-colors">
+<img class="w-full h-full object-cover" data-alt="Action shot of a melamine bowl being placed on a hard surface, demonstrating the drop-resistant properties of the Professional Series. The focus is sharp on the bowl's rim, which shows no chipping or wear. The lighting is bright and industrial, reflecting the reliability and strength of Kuoxing Melamineware's manufacturing process." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM6SK66QnsRtE0xp6-SUU7oH92_nMutPq6Kjn_SaigwDwZEZtUOjLeb-GbXLfDsaeDevZ6M5tyFZ2_YNL6jPD1MUfgDB5h9sb2BMzc7V5Kq7cLU7RFlFnOB0uWxDtnKi1OJOSVPyJGUiyMZRZsJaPaYyX7VzqgFS2y7IJQxILvGlztuX1PYdrsxu6TF98nNuDJcmHptJ-eAraRJbdjofbVIQL4W1eSXqDbRaYeITux6Yt_OhBHah34IgZmyzOpSRopHvQRdv3W8iw"/>
+</div>
+<div class="aspect-square border border-outline-variant overflow-hidden cursor-pointer hover:border-primary transition-colors">
+<img class="w-full h-full object-cover" data-alt="A lifestyle arrangement of the 24-piece melamine set in a modern hotel dining environment. The plates and bowls are set on a long wooden table under warm spotlighting, demonstrating how the industrial-grade material achieves a high-end luxury aesthetic suitable for hospitality distribution." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoKeZRHtSxJsWF6l6CTqgw5G4mDpwt-ahMra36wa5sqBmKAEJXMzLXJdrDu8uw_meVPYdcVbQ1L8bRysLfXmOX3xNemQ-YPml42Hf2Gl5VWcnHVElYCme2m-5jYYFARF7g_sOVpWXP0K-Y3pVnpdfSs5TGnE5xv6e-zota-4pOdVprpk7_-zIRwxlti7LNnrNMesxwUnWj-64vh3OwGXZeLaV3kV7p3baW-Zjfg834HHEjqWrAu0vCKrWuOKg4Moxf2gQcd_1uy0c"/>
+</div>
+<div class="aspect-square border border-outline-variant overflow-hidden cursor-pointer hover:border-primary transition-colors relative">
+<img class="w-full h-full object-cover" data-alt="Technical view of multiple color options for the melamine dinner set, including charcoal grey, ivory white, and forest green. The items are arranged in a precise grid layout, reflecting the industrial order and manufacturing consistency of the product line. High-contrast lighting ensures each color's depth is visible." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEMySXsAwysXloaBuBznuirMMww0NaZGafAzVEXsTpBv6qiAjAoJshADK6wjxQFtop4bqEslSh8W1pvww6K9IctMFwyGXj-seeKaqWOUf_utnbBMZjWYe5WRhgKdbAG7_NdgtgTWbJD-jVWUZmgw37vjp74neu9X9kMNR0thvkO43v4sMwTZeV_p7TuqU4IbgJzxxLQUxL02COe6NH-Fn9TFgW4KKkpibQmG6LuLaZkNRyxpOuT1nEPkpG3QdPcMWLUtHXptJ_vaI"/>
+<div class="absolute inset-0 bg-primary/40 flex items-center justify-center text-white font-label-caps">+5 More</div>
+</div>
+</div>
+</div>
+<!-- Right Side: Details -->
+<div class="lg:col-span-5 space-y-lg">
+<header class="space-y-sm">
+<div class="flex items-center gap-4">
+<span class="bg-surface-container text-on-surface-variant px-2 py-0.5 font-label-caps border border-outline-variant">SKU: KX-PS24-001</span>
+<span class="text-secondary font-label-caps flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">inventory_2</span>
+                            IN STOCK
+                        </span>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary">Professional Series Melamine Dinner Set - 24 Piece</h1>
+<p class="font-body-lg text-on-surface-variant">Engineered for high-traffic hospitality environments, our Professional Series combines the elegant aesthetics of traditional ceramics with the indestructible performance of premium A5 melamine.</p>
+</header>
+<!-- Features Bento -->
+<div class="grid grid-cols-2 gap-md border-y border-outline-variant py-md">
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">architecture</span>
+<div>
+<p class="font-label-caps text-primary">Ceramic-like texture</p>
+<p class="text-xs text-on-surface-variant">Heavy-weight feel that mimics high-end porcelain.</p>
+</div>
+</div>
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">gavel</span>
+<div>
+<p class="font-label-caps text-primary">Drop-resistant</p>
+<p class="text-xs text-on-surface-variant">Engineered to withstand daily industrial impact.</p>
+</div>
+</div>
+</div>
+<!-- Parameters Table -->
+<div class="space-y-sm">
+<h3 class="font-headline-sm text-headline-sm text-primary uppercase tracking-tight">Technical Specifications</h3>
+<div class="border border-outline-variant overflow-hidden">
+<div class="grid grid-cols-2 bg-surface-container border-b border-outline-variant">
+<div class="p-4 font-label-caps text-on-surface-variant">Material</div>
+<div class="p-4 font-data-tabular font-semibold">A5 Food Grade Melamine</div>
+</div>
+<div class="grid grid-cols-2 bg-white border-b border-outline-variant">
+<div class="p-4 font-label-caps text-on-surface-variant">Temperature Range</div>
+<div class="p-4 font-data-tabular font-semibold">-30℃ ~ 120℃</div>
+</div>
+<div class="grid grid-cols-2 bg-surface-container border-b border-outline-variant">
+<div class="p-4 font-label-caps text-on-surface-variant">Certification</div>
+<div class="p-4 font-data-tabular font-semibold flex items-center gap-2">
+<span class="bg-white border border-outline-variant px-2 py-0.5">FDA</span>
+<span class="bg-white border border-outline-variant px-2 py-0.5">EEC</span>
+<span class="bg-white border border-outline-variant px-2 py-0.5">LFGB</span>
+</div>
+</div>
+<div class="grid grid-cols-2 bg-white border-b border-outline-variant">
+<div class="p-4 font-label-caps text-on-surface-variant">Set Weight</div>
+<div class="p-4 font-data-tabular font-semibold">8.4 kg (Gross)</div>
+</div>
+<div class="grid grid-cols-2 bg-surface-container">
+<div class="p-4 font-label-caps text-on-surface-variant">Color Options</div>
+<div class="p-4 flex gap-2">
+<div class="w-6 h-6 bg-[#FFFFFF] border border-outline-variant rounded-full" title="Ivory White"></div>
+<div class="w-6 h-6 bg-[#27272A] rounded-full" title="Matte Charcoal"></div>
+<div class="w-6 h-6 bg-[#15803D] rounded-full" title="Forest Green"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between text-xs font-label-caps text-on-surface-variant pt-2">
+<span>MOQ: 500 SETS</span>
+<a class="text-primary underline flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">download</span>
+                            DOWNLOAD TECH SPECS (PDF)
+                        </a>
+</div>
+</div>
+<!-- Inquiry Section -->
+<div class="space-y-sm pt-md">
+<button class="w-full bg-primary text-white py-5 font-headline-sm uppercase tracking-widest hover:bg-slate-800 transition-colors active:scale-[0.98] transition-transform">
+                        Request Bulk Quote
+                    </button>
+<button class="w-full border-2 border-primary text-primary py-4 font-headline-sm uppercase tracking-widest flex items-center justify-center gap-2 hover:bg-slate-50 transition-colors active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined">chat</span>
+                        Chat on WhatsApp
+                    </button>
+</div>
+</div>
+</div>
+<!-- Related Products Section -->
+<section class="mt-xl pt-xl border-t border-outline-variant">
+<h2 class="font-headline-md text-headline-md text-primary mb-lg uppercase tracking-tighter">Related Professional Series</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<!-- Related Item 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-square bg-white border border-outline-variant mb-sm overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sleek melamine salad bowl set in deep navy blue, displayed in a minimal kitchen environment. The bowls are nested, showing the consistent wall thickness and heavy-duty industrial finish of the Kuoxing Professional Series. Lighting is high-key and modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU6BshQMpcpwSzHF0067wRp_pCDG5C8xkVslhc8I3eSh6grXCeWDrkSoGGFsNDxlc3flcD63QoOX55NDjqRZLbMjPKbOMUWYnBEAormq9tqU9JF99gw54OaLJV9C7kcAhLdFzzUPDZwd_agUylzSlY3SHIWZXUIV5IE7N4yzB1iuLZnWtdo-FmHptyxor_wLjMK2Wssm1mPcHiWrhhoDAuOKfn6p8Gg2-5MhwRp-IDizEoThzXmiU9PhJ_a0Mso4N4uKn-nCZgWOI"/>
+</div>
+<p class="font-label-caps text-on-surface-variant mb-1">KX-SB12-05</p>
+<h4 class="font-headline-sm text-sm uppercase font-bold text-primary group-hover:underline">Deep Salad Bowl Set</h4>
+</div>
+<!-- Related Item 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-square bg-white border border-outline-variant mb-sm overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern rectangular melamine serving trays with a textured stone finish. The trays are arranged diagonally across the frame on a stainless steel commercial counter, emphasizing their industrial utility and modern aesthetic. Bright, even lighting highlights the material details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPms4xblyIA4RhWv59MuADoukT8LhyQHZXZYOeIfjTUNVF0ZtHXf64f54l_WEGG7UD1P2p1OcsnxLLObjPZ791Q77cyQ1lNd7lROwnh_5UqsAwZIX-bmPGLTKSncm2mBLIbQABJ6HtldjUdkSyS2a6LxY0jxT7x9Cav1dwsGQhnLFCm4xGGHhZ1JaSNT6oroazQds-GjeQEb2VwcqScWvTeWQ6HhxO_UBMmSYCVMvILvMuqGNnF6QFiNAwu-CPdPv-JT3On0qZ-o4"/>
+</div>
+<p class="font-label-caps text-on-surface-variant mb-1">KX-RT40-02</p>
+<h4 class="font-headline-sm text-sm uppercase font-bold text-primary group-hover:underline">Rectangular Serving Trays</h4>
+</div>
+<!-- Related Item 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-square bg-white border border-outline-variant mb-sm overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Individual stackable melamine coffee mugs in ivory white, featuring a modern square-handle design. The mugs are positioned against a clean white background, showcasing the perfect uniformity achieved through industrial precision molding. The mood is clinical yet premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFsSLCSL1WE1R8M8YOQz_U38woo0JtTXtlCZs94IVQpjDM6ZublS03wD0XjuR79a8-LBnP78zjHb2sH-ojuUPZvoCEA_3QCMQBSqNDYjcbEiebQV_zXX5zUScOkaOQ1H3FuwwqrrQosH1amsNPr39c-K3U3uOMfqUyqX1C-Opjz1KWVAREPCEWYBJn5Ou8Yz7AIZk9EHKOQhRHcO_y48VxXSvX_Y6btZdIQO6rsFOJHKPpyu6tBi6UOwrQ8mKSFXhWjxG2I72DveI"/>
+</div>
+<p class="font-label-caps text-on-surface-variant mb-1">KX-CM08-01</p>
+<h4 class="font-headline-sm text-sm uppercase font-bold text-primary group-hover:underline">Stackable Hotel Mugs</h4>
+</div>
+<!-- Related Item 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-square bg-white border border-outline-variant mb-sm overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A complete melamine sushi serving set in matte black, including soy sauce dishes and long platters. The set is beautifully arranged on a bamboo mat, lit with a single focused light source that highlights the subtle wood-grain texture molded into the melamine. Sophisticated industrial craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGcWr16e3re-e_-8gvoABClLXKgQjngyp-Bgzgpd6obkcwtcnaCBLuHL36uip7AGQNsW5N3FjFejDEIK4OW9s9il4STBA9ofWfd4zf1RF3UXDhHBp02ePP5mkjVZ3lYrlTayKXDiWzPSdtprD72pEOoH1re9h5wG3WXOP4HLwN9yKqzLFO7c3y8UbkYR7Hn3IKVlXexDKLWQCW2Pui785VpwSH1kP0_trIo0QA7f2k2rA4f2u4qZe8w8O7ln1Cajp4znyAvSnwMGQ"/>
+</div>
+<p class="font-label-caps text-on-surface-variant mb-1">KX-SS05-88</p>
+<h4 class="font-headline-sm text-sm uppercase font-bold text-primary group-hover:underline">Oriental Sushi Platter Set</h4>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200 mt-xl">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 py-16 max-w-7xl mx-auto font-['Work_Sans'] text-sm">
+<div class="space-y-6">
+<div class="text-lg font-bold text-slate-900 uppercase">Kuoxing Melamineware</div>
+<p class="text-slate-600 leading-relaxed">Pioneering industrial-grade melamine manufacturing for over 25 years. Global supply chains powered by precision and trust.</p>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold uppercase tracking-widest text-xs text-slate-900">Information</h4>
+<ul class="space-y-2 text-slate-600">
+<li class="hover:text-slate-900 cursor-pointer underline">Technical Specs</li>
+<li class="hover:text-slate-900 cursor-pointer underline">MOQ Policy</li>
+<li class="hover:text-slate-900 cursor-pointer underline">Compliance Docs</li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold uppercase tracking-widest text-xs text-slate-900">Legal</h4>
+<ul class="space-y-2 text-slate-600">
+<li class="hover:text-slate-900 cursor-pointer underline">Privacy Policy</li>
+<li class="hover:text-slate-900 cursor-pointer underline">Terms of Export</li>
+<li class="hover:text-slate-900 cursor-pointer underline">Sustainability</li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold uppercase tracking-widest text-xs text-slate-900">Global Headquaters</h4>
+<p class="text-slate-600">Industrial Zone 4, Xiamen, Fujian Province, China</p>
+<button class="text-slate-900 underline font-bold uppercase text-xs">Contact Us</button>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-8 border-t border-slate-200">
+<p class="text-xs text-slate-500 text-center">© 2024 Kuoxing Melamineware Industrial Co. FDA &amp; EEC Certified. All manufacturing processes ISO 9001:2015 compliant.</p>
+</div>
+</footer>
+</body></html>

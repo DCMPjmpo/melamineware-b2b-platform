@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#76777d",
+                        "primary-fixed": "#dae2fd",
+                        "surface-container-low": "#f6f3f5",
+                        "on-primary-container": "#7c839b",
+                        "on-surface-variant": "#45464d",
+                        "secondary-fixed-dim": "#79db8d",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#98805d",
+                        "secondary-fixed": "#95f8a7",
+                        "surface-container": "#f0edef",
+                        "on-background": "#1b1b1d",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#007233",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#271901",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "surface": "#fcf8fa",
+                        "primary-container": "#131b2e",
+                        "secondary": "#006d30",
+                        "surface-container-highest": "#e4e2e4",
+                        "on-tertiary-fixed": "#271901",
+                        "primary": "#000000",
+                        "tertiary": "#000000",
+                        "surface-variant": "#e4e2e4",
+                        "tertiary-fixed": "#fcdeb5",
+                        "inverse-surface": "#303032",
+                        "on-error": "#ffffff",
+                        "background": "#fcf8fa",
+                        "secondary-container": "#92f5a4",
+                        "surface-dim": "#dcd9db",
+                        "on-surface": "#1b1b1d",
+                        "on-secondary-fixed-variant": "#005323",
+                        "inverse-primary": "#bec6e0",
+                        "outline-variant": "#c6c6cd",
+                        "on-tertiary-fixed-variant": "#574425",
+                        "surface-container-high": "#eae7e9",
+                        "tertiary-fixed-dim": "#dec29a",
+                        "inverse-on-surface": "#f3f0f2",
+                        "on-secondary-fixed": "#00210a",
+                        "surface-bright": "#fcf8fa",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#565e74",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#131b2e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "4px",
+                        "gutter": "24px",
+                        "md": "24px",
+                        "xs": "8px",
+                        "sm": "16px",
+                        "lg": "48px",
+                        "xl": "80px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Work Sans"],
+                        "data-tabular": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Work Sans"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Work Sans"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "data-tabular": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["30px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+<body class="bg-white text-on-background font-body-md">
+<!-- TopNavBar -->
+<header class="bg-white border-b border-slate-200 sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-8 h-20 max-w-7xl mx-auto">
+<div class="text-xl font-black tracking-tighter text-slate-900 uppercase">Kuoxing Melamineware</div>
+<nav class="hidden md:flex space-x-8">
+<a class="font-display-lg text-xs font-semibold uppercase tracking-wider text-slate-500 hover:text-slate-900 transition-all duration-200" href="#">Products</a>
+<a class="font-display-lg text-xs font-semibold uppercase tracking-wider text-slate-500 hover:text-slate-900 transition-all duration-200" href="#">Certifications</a>
+<a class="font-display-lg text-xs font-semibold uppercase tracking-wider text-slate-500 hover:text-slate-900 transition-all duration-200" href="#">About Us</a>
+<a class="font-display-lg text-xs font-semibold uppercase tracking-wider text-slate-900 border-b-2 border-slate-900 pb-1" href="#">Contact Us</a>
+</nav>
+<div class="flex items-center space-x-6">
+<span class="material-symbols-outlined text-slate-900 cursor-pointer transition-transform active:scale-95" data-icon="search">search</span>
+<span class="material-symbols-outlined text-slate-900 cursor-pointer transition-transform active:scale-95" data-icon="language">language</span>
+<button class="bg-primary px-6 py-2 text-white font-display-lg text-xs font-semibold uppercase tracking-wider transition-transform active:scale-95">Send Inquiry</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-8 py-xl">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
+<!-- Left Side: Wholesale Inquiry Form -->
+<section class="flex flex-col space-y-md">
+<div class="space-y-xs">
+<span class="font-label-caps text-on-primary-container uppercase tracking-widest">B2B INQUIRY</span>
+<h1 class="font-display-lg text-display-lg text-slate-900">Request Wholesale Catalog</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">Professional manufacturing since 2004. Our sales team provides technical specifications and MOQ-based pricing for bulk orders.</p>
+</div>
+<form class="space-y-sm mt-sm">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-sm">
+<div class="space-y-xs">
+<label class="font-label-caps text-slate-900 block">NAME</label>
+<input class="w-full border border-outline-variant px-sm py-sm focus:border-slate-900 focus:ring-0 rounded-none transition-colors" placeholder="Full Name" required="" type="text"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-caps text-slate-900 block">COMPANY NAME</label>
+<input class="w-full border border-outline-variant px-sm py-sm focus:border-slate-900 focus:ring-0 rounded-none transition-colors" placeholder="Legal Entity Name" required="" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-sm">
+<div class="space-y-xs">
+<label class="font-label-caps text-slate-900 block">EMAIL ADDRESS</label>
+<input class="w-full border border-outline-variant px-sm py-sm focus:border-slate-900 focus:ring-0 rounded-none transition-colors" placeholder="work@company.com" required="" type="email"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-caps text-slate-900 block">WHATSAPP NUMBER</label>
+<input class="w-full border border-outline-variant px-sm py-sm focus:border-slate-900 focus:ring-0 rounded-none transition-colors" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-sm">
+<div class="space-y-xs">
+<label class="font-label-caps text-slate-900 block">INTERESTED PRODUCT MODEL</label>
+<input class="w-full border border-outline-variant px-sm py-sm focus:border-slate-900 focus:ring-0 rounded-none transition-colors" placeholder="SKU or Series Name" type="text"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-caps text-slate-900 block">REQUIRED QUANTITY</label>
+<input class="w-full border border-outline-variant px-sm py-sm focus:border-slate-900 focus:ring-0 rounded-none transition-colors" placeholder="e.g. 5000 units" type="text"/>
+</div>
+</div>
+<div class="space-y-xs">
+<label class="font-label-caps text-slate-900 block">MESSAGE / SPECIAL REQUIREMENTS</label>
+<textarea class="w-full border border-outline-variant px-sm py-sm focus:border-slate-900 focus:ring-0 rounded-none transition-colors" placeholder="Specify custom branding, packaging, or logistics requirements..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-md font-display-lg text-xs font-bold uppercase tracking-widest transition-all hover:bg-slate-800 active:scale-[0.98]" type="submit">
+                        Send Inquiry
+                    </button>
+</form>
+</section>
+<!-- Right Side: Contact Information & Branding -->
+<section class="flex flex-col space-y-lg">
+<div class="aspect-video relative overflow-hidden bg-surface-container">
+<img alt="Kuoxing Factory Facility" class="object-cover w-full h-full" data-alt="A clean and modern industrial factory interior in Dongguan, China, showcasing high-precision melamine molding machinery and pristine manufacturing conditions. The lighting is bright and professional, emphasizing the factory's commitment to safety and compliance with international standards. The atmosphere is organized and efficient, reflecting a high-end B2B manufacturing environment with a neutral color palette of whites and grays." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8PnsUkAgA1Ryp49_rkdgvYUwaTuie84axqwJZfuQLm4POcFqB0SJeBphCOpKLJq6Ly9exLrGugeS6_ililXxkdxr2Pl1ReW-2E6_mlV3uoHB4Rxz7fNMM613xaSYEXp8EODf50UzYAdm-x4GVSQLUiFf3a-G-ZhkRZWGcfgNjOVHFHk3GqF3pKUDgJT8id8Qmho6osn25adtk1Jp8--q4q07UVTlRps7lOXi-k0tk3rlvjlAd81KLKWfB6daKql-vQuPuyhFjezQ"/>
+<div class="absolute top-sm right-sm bg-secondary px-sm py-xs flex items-center gap-xs">
+<span class="material-symbols-outlined text-white text-sm" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-caps text-white">FDA &amp; EEC CERTIFIED</span>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-md">
+<!-- Direct Contact Card -->
+<div class="p-lg border border-outline-variant space-y-sm bg-surface-container-lowest shadow-sm">
+<span class="font-label-caps text-on-primary-container">DIRECT B2B CHANNELS</span>
+<div class="space-y-md">
+<div class="flex items-center gap-md group cursor-pointer">
+<div class="w-12 h-12 bg-secondary flex items-center justify-center transition-transform group-hover:scale-105">
+<span class="material-symbols-outlined text-white" data-icon="chat">chat</span>
+</div>
+<div>
+<p class="font-label-caps text-on-surface-variant">WHATSAPP CONTACT</p>
+<p class="font-headline-sm text-slate-900">+86 138 2928 3344</p>
+</div>
+</div>
+<div class="flex items-center gap-md group">
+<div class="w-12 h-12 bg-slate-900 flex items-center justify-center transition-transform group-hover:scale-105">
+<span class="material-symbols-outlined text-white" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="font-label-caps text-on-surface-variant">EMAIL</p>
+<p class="font-headline-sm text-slate-900 text-lg">sales@kuoxingmelamine.com</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Factory & Hours Card -->
+<div class="p-lg border border-outline-variant space-y-md bg-white">
+<div class="space-y-sm">
+<span class="font-label-caps text-on-primary-container">FACTORY ADDRESS</span>
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-slate-900" data-icon="location_on">location_on</span>
+<div>
+<p class="font-body-lg text-slate-900 font-semibold">Dongguan, Guangdong, China</p>
+<p class="font-body-md text-on-surface-variant">Industrial Zone 4, Dalang Town, 523770</p>
+</div>
+</div>
+</div>
+<div class="space-y-sm">
+<span class="font-label-caps text-on-primary-container">BUSINESS HOURS</span>
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-slate-900" data-icon="schedule">schedule</span>
+<div>
+<p class="font-body-lg text-slate-900">Monday - Friday</p>
+<p class="font-body-md text-on-surface-variant">09:00 - 18:00 (GMT+8)</p>
+</div>
+</div>
+</div>
+<div class="pt-sm">
+<img alt="Factory Location Map" class="w-full h-32 object-cover border border-outline-variant opacity-80" data-alt="A stylized minimalist map rendering of the Pearl River Delta industrial region, focusing on Dongguan, China." data-location="Dongguan" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXGoPREZe6ReHUjgOE7zstB7-TqrLPiscKnCNe2o0m1G9peIup0IaFu_XNtzzWfdSfndSNq0QprzEGiHDrIcw9TXunk_RvLOQg7rH7C1vvYeP2KzYNX3Z9tYJ4BML-hdKZq7O-PguZrgyLKGiO9mf13pxWzqb6qQ41gJsvou3JHlkpjBgAn32b7-2aSItU6ycgXz7fCIDqN0qpqYphvS2Eyfv58_aLzQUWMwSpb0UCIZnFEhLkkvTkunGjmt5AsuOaGIH5VRrK3DY"/>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Trust Bar -->
+<section class="bg-surface-container-low py-lg border-t border-b border-slate-100">
+<div class="max-w-7xl mx-auto px-8 flex flex-wrap justify-between items-center opacity-70 grayscale">
+<span class="font-label-caps">FDA COMPLIANT</span>
+<span class="font-label-caps">EEC 1935/2004</span>
+<span class="font-label-caps">ISO 9001:2015</span>
+<span class="font-label-caps">REACH REGISTERED</span>
+<span class="font-label-caps">SGS TESTED</span>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 py-16 max-w-7xl mx-auto">
+<div class="space-y-sm">
+<div class="text-lg font-bold text-slate-900 uppercase">Kuoxing Melamineware</div>
+<p class="font-body-md text-slate-600">Global B2B leader in high-durability melamine dinnerware for the hospitality industry.</p>
+</div>
+<div class="space-y-sm">
+<h4 class="font-label-caps text-slate-900">RESOURCES</h4>
+<ul class="space-y-xs">
+<li><a class="font-body-md text-slate-600 hover:text-slate-900 underline transition-colors" href="#">Technical Specs</a></li>
+<li><a class="font-body-md text-slate-600 hover:text-slate-900 underline transition-colors" href="#">MOQ Policy</a></li>
+</ul>
+</div>
+<div class="space-y-sm">
+<h4 class="font-label-caps text-slate-900">LEGAL</h4>
+<ul class="space-y-xs">
+<li><a class="font-body-md text-slate-600 hover:text-slate-900 underline transition-colors" href="#">Compliance Docs</a></li>
+<li><a class="font-body-md text-slate-600 hover:text-slate-900 underline transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div class="space-y-sm text-right">
+<h4 class="font-label-caps text-slate-900">GLOBAL HEADQUARTERS</h4>
+<p class="font-body-md text-slate-600">Dongguan, China</p>
+<p class="font-body-md text-slate-600">+86 769 833 0000</p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-4 border-t border-slate-200 flex justify-between items-center">
+<p class="font-body-md text-sm text-slate-600">© 2024 Kuoxing Melamineware Industrial Co. Ltd. FDA &amp; EEC Certified.</p>
+</div>
+</footer>
+</body></html>

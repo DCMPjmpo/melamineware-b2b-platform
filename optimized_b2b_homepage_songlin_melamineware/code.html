@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+
+<html class="light" data-site-language="zh-CN" data-site-mode="cn" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#76777d",
+                        "primary-fixed": "#dae2fd",
+                        "surface-container-low": "#f6f3f5",
+                        "on-primary-container": "#7c839b",
+                        "on-surface-variant": "#45464d",
+                        "secondary-fixed-dim": "#79db8d",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#98805d",
+                        "secondary-fixed": "#95f8a7",
+                        "surface-container": "#f0edef",
+                        "on-background": "#1b1b1d",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#007233",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#271901",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "surface": "#fcf8fa",
+                        "primary-container": "#131b2e",
+                        "secondary": "#006d30",
+                        "surface-container-highest": "#e4e2e4",
+                        "on-tertiary-fixed": "#271901",
+                        "primary": "#000000",
+                        "tertiary": "#000000",
+                        "surface-variant": "#e4e2e4",
+                        "tertiary-fixed": "#fcdeb5",
+                        "inverse-surface": "#303032",
+                        "on-error": "#ffffff",
+                        "background": "#fcf8fa",
+                        "secondary-container": "#92f5a4",
+                        "surface-dim": "#dcd9db",
+                        "on-surface": "#1b1b1d",
+                        "on-secondary-fixed-variant": "#005323",
+                        "inverse-primary": "#bec6e0",
+                        "outline-variant": "#c6c6cd",
+                        "on-tertiary-fixed-variant": "#574425",
+                        "surface-container-high": "#eae7e9",
+                        "tertiary-fixed-dim": "#dec29a",
+                        "inverse-on-surface": "#f3f0f2",
+                        "on-secondary-fixed": "#00210a",
+                        "surface-bright": "#fcf8fa",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#565e74",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#131b2e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "4px",
+                        "gutter": "24px",
+                        "md": "24px",
+                        "xs": "8px",
+                        "sm": "16px",
+                        "lg": "48px",
+                        "xl": "80px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Work Sans"],
+                        "data-tabular": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Work Sans"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Work Sans"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "data-tabular": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["30px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-clip {
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- Top Navigation -->
+<header class="bg-white sticky top-0 z-50 border-b border-slate-200">
+<div class="flex justify-between items-center w-full px-8 h-20 max-w-7xl mx-auto">
+<div class="text-xl font-black tracking-tighter text-slate-900 uppercase">SONGLIN MELAMINEWARE</div>
+<nav class="hidden md:flex space-x-8"><a class="font-label-caps text-xs text-slate-900 border-b-2 border-slate-900 pb-1" href="#">Products</a>
+<a class="font-label-caps text-xs text-slate-500 hover:text-slate-900 transition-all duration-200" href="#">Certifications</a>
+<a class="font-label-caps text-xs text-slate-500 hover:text-slate-900 transition-all duration-200" href="#">ABOUT US</a>
+<a class="font-label-caps text-xs text-slate-500 hover:text-slate-900 transition-all duration-200" href="#">CONTACT US</a></nav>
+<div class="flex items-center space-x-6"><span class="material-symbols-outlined text-slate-900 cursor-pointer hover:bg-slate-50 p-2 transition-all" data-icon="search">search</span>
+<span class="material-symbols-outlined text-slate-900 cursor-pointer hover:bg-slate-50 p-2 transition-all" data-icon="language">language</span>
+<button class="bg-primary text-white px-6 py-3 font-label-caps text-xs active:scale-95 transition-transform">SEND INQUIRY</button></div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[819px] flex items-center overflow-hidden bg-slate-900">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60" data-alt="High-end restaurant setting with elegant white melamine plates and bowls set on a dark slate table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnSs0JFSLO2d7X9c7lt5Hy4uocBe-Dhrw2jVb-xZauUyd3d8P8lRNLFU3p8Gc1kVqtSErl5LFfjzywDZa1yCaJr89bemwFbO2t5LGvMYjuMK4zz_nMEaKWosQPyS8yqYcvlQCA3vlINpzVQ0vx6fQkSg57ojnw3nijtjm0GLOnnRcWkBSgOddoOf0cUHwFwgrzySx7nlNr8dh3pK6LOfZtk70_k6dWaiHL11d5nwfPuQTGmZ4k0dbQUMxmb2urmxuysQrbr4YaRjI"/>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-3xl text-white">
+<h1 class="font-display-lg text-display-lg mb-6 leading-tight uppercase">
+                        SONGLIN MELAMINEWARE: PREMIUM WHOLESALE TABLEWARE
+                    </h1>
+<p class="font-body-lg text-body-lg mb-10 text-slate-200">
+                        5x More Durable Than Ceramic | FDA/EEC/EN71 Certified | Drop &amp; Heat Resistant
+                    </p>
+<div class="flex space-x-4">
+<button class="bg-white text-primary px-10 py-5 font-display-lg text-xs font-bold uppercase tracking-widest hover:bg-slate-100 transition-all">
+                            View Catalog
+                        </button>
+<button class="border border-white text-white px-10 py-5 font-display-lg text-xs font-bold uppercase tracking-widest hover:bg-white/10 transition-all">
+                            Our Factory
+                        </button>
+</div>
+</div>
+</div>
+<!-- Trust Bar Overlay -->
+<div class="absolute bottom-0 left-0 right-0 bg-white/10 backdrop-blur-md border-t border-white/20 py-6">
+<div class="max-w-7xl mx-auto px-8 flex justify-between items-center opacity-80 overflow-x-auto whitespace-nowrap gap-8">
+<span class="font-label-caps text-white">FDA APPROVED</span>
+<span class="font-label-caps text-white">EEC CERTIFIED</span>
+<span class="font-label-caps text-white">EN71 COMPLIANT</span>
+<span class="font-label-caps text-white">BPA FREE</span>
+<span class="font-label-caps text-white">DISHWASHER SAFE</span>
+<span class="font-label-caps text-white">MICROWAVE SAFE (SELECT MODELS)</span>
+</div>
+</div>
+</section>
+<!-- Factory Advantages Section -->
+<section class="py-xl bg-white border-b border-slate-100">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="flex flex-col">
+<span class="material-symbols-outlined text-primary mb-4 text-3xl" data-icon="energy_savings_leaf">energy_savings_leaf</span>
+<h3 class="font-headline-sm text-lg mb-2">Drop-resistant</h3>
+<p class="font-body-md text-slate-500 text-sm">5x stronger than ceramic for lower replacement costs.</p>
+</div>
+<div class="flex flex-col">
+<span class="material-symbols-outlined text-primary mb-4 text-3xl" data-icon="verified">verified</span>
+<h3 class="font-headline-sm text-lg mb-2">Food-safe</h3>
+<p class="font-body-md text-slate-500 text-sm">Strictly FDA/EEC/EN71 compliant for global markets.</p>
+</div>
+<div class="flex flex-col">
+<span class="material-symbols-outlined text-primary mb-4 text-3xl" data-icon="cleaning">cleaning</span>
+<h3 class="font-headline-sm text-lg mb-2">Easy to clean</h3>
+<p class="font-body-md text-slate-500 text-sm">High-density melamine, dishwasher safe.</p>
+</div>
+<div class="flex flex-col">
+<span class="material-symbols-outlined text-primary mb-4 text-3xl" data-icon="precision_manufacturing">precision_manufacturing</span>
+<h3 class="font-headline-sm text-lg mb-2">OEM/ODM supported</h3>
+<p class="font-body-md text-slate-500 text-sm">Custom molding and branding for global partners.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Grid -->
+<section class="py-xl max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Large Feature Tile -->
+<div class="md:col-span-2 relative group cursor-pointer overflow-hidden aspect-[16/9]">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A minimalist collection of modern white melamine dinner sets" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPqd_1A33galLc5jSpWUBzPutkDXEWDxQcnlMgYpRRRW9wD7pLFvYRVfxcWKXmR-7DxuBEHFq7AkiydbPyiUSb37XbGVluPJfzsRuKAV1K79E6ZMgBoiTk-qgwPKToBui39qcQv-auIXw5j6-RJITWAlYh_vpp1x3U_iC-8Cnhh7yDvmzxhHn_50LWYoqLrMFEc3Z1JrLfUDhqK4lrRqgGFpP1rYxy8mjjOgop9E-DUgqHB0imvLE9N3_BbahC2keXDQNoMeEpWXk"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all flex flex-col justify-end p-8">
+<h3 class="font-display-lg text-headline-md text-white">Dinner Sets</h3>
+<p class="text-white/80 font-body-md mt-2">Complete collections for luxury hospitality</p>
+</div>
+</div>
+<!-- Small Tiles -->
+<div class="grid grid-cols-1 gap-gutter">
+<div class="relative group cursor-pointer overflow-hidden">
+<img class="w-full aspect-square object-cover" data-alt="Close-up of minimalist melamine bowls" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEGAMUdVTmO3C1AzqkwvYEDfE4atuxKehGDOXGZ6Hf9UMen24hnT0TgOn6VT5yXMPu_Fv7FHg_I0F6PZ-q3mQX_Uvil9NVHtpahB505yNMhhUNroT5L2DnfhfK1Jvk_RbmTt-DuCjGgtxuMdgtJc8WsDpZDfRPgtOSo3vRBb1dx5ABNhLy3F_j6tR3D2vRWsRv8tjm69GJyhCZ49SOz3gyydQ9CwV7vonzETZq_a2m5eU3gVz-eX43x4WlM5JpGJjcycrJWyW3Jm8"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 flex items-center justify-center">
+<span class="font-label-caps text-white text-lg tracking-[0.2em]">Bowls</span>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter mt-gutter">
+<div class="relative group cursor-pointer overflow-hidden border border-slate-200">
+<div class="p-8 aspect-square flex flex-col items-center justify-center bg-white group-hover:bg-slate-50 transition-colors">
+<span class="material-symbols-outlined text-4xl mb-4 text-slate-400" data-icon="restaurant">restaurant</span>
+<h4 class="font-label-caps text-slate-900">Plates</h4>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden border border-slate-200">
+<div class="p-8 aspect-square flex flex-col items-center justify-center bg-white group-hover:bg-slate-50 transition-colors">
+<span class="material-symbols-outlined text-4xl mb-4 text-slate-400" data-icon="local_cafe">local_cafe</span>
+<h4 class="font-label-caps text-slate-900">Cups</h4>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden border border-slate-200">
+<div class="p-8 aspect-square flex flex-col items-center justify-center bg-white group-hover:bg-slate-50 transition-colors">
+<span class="material-symbols-outlined text-4xl mb-4 text-slate-400" data-icon="child_care">child_care</span>
+<h4 class="font-label-caps text-slate-900">Children</h4>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden border border-slate-200">
+<div class="p-8 aspect-square flex flex-col items-center justify-center bg-white group-hover:bg-slate-50 transition-colors">
+<span class="material-symbols-outlined text-4xl mb-4 text-slate-400" data-icon="flatware">flatware</span>
+<h4 class="font-label-caps text-slate-900">Cutlery</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Hot Sale Section -->
+<section class="bg-slate-50 py-xl border-y border-slate-200">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-display-lg text-headline-md text-slate-900 mb-2">Hot Sale Products</h2>
+<p class="font-body-md text-slate-500 uppercase tracking-widest text-xs">Proven Performance in Global Markets</p>
+</div>
+<a class="font-label-caps text-primary border-b border-primary pb-1 hover:text-slate-600 transition-colors" href="#">View All Bestsellers</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<!-- Product 1 -->
+<div class="bg-white border border-slate-200 group">
+<div class="aspect-[4/5] overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="A minimalist white melamine dinner plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWcTu1_GlIk-ZCZl2t7pOHH8axf4YMsEGX4jyyyTYrZQZWWKm23ukr1LhMKisE595fHwm3ZpPvVpf-9HqqvN-svzGar-IuLJB9H63-rOhOy9gKEBow7cL7m56zPc5wG8-Hjxx_ZMtlb7YOeywUWTm7mECMckw1ueujbZlMxIQhZqemkyyR20arHF1bItSRPsUwPQNho7bQHjnqPkRxZT0oHOXYdxYH4k-OBZlN9ltro_GFGLJYCTRM5HlLb9hA0-wS6_nQHqmPm0g"/>
+<div class="absolute top-4 right-4">
+<span class="bg-secondary text-white px-3 py-1 text-[10px] font-bold uppercase tracking-tighter">In Stock</span>
+</div>
+</div>
+<div class="p-6">
+<p class="font-label-caps text-slate-400 mb-1">SKU: KX-7022-W</p>
+<h4 class="font-headline-sm text-lg mb-2">Artisan Texture Plate</h4>
+<div class="flex justify-between items-center mt-6">
+<span class="font-label-caps text-slate-900">MOQ: 500 PCS</span>
+<button class="text-primary font-label-caps underline hover:text-slate-600 transition-colors">Inquire Now</button>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="bg-white border border-slate-200 group">
+<div class="aspect-[4/5] overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Deep melamine serving bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPSHaO_tx_nJwPW8aRQS6ay91CkF7bq8yvPdGXv6qLClI0r9i9eLllZNVU9xJJHmtMvL73s1ssTYZjmzdb99HCso5nC4iBJq4D3XhA4Mqb3YCiwiyr_uvV0ltkfD7Aw6xSO4Xf7DNUfUF_Oty0iYRWIzM9yZG-BLKmqLQD2K8mzB4Phu_kDyjBbXe-K4pzR9E8Jw21IhVdI-1B_cUjw4V18dRShjiN5K9hgY1_WpQ-IZAWhN-k0v3BQeZ65nx03WxIbyBX6e-6mEU"/>
+</div>
+<div class="p-6">
+<p class="font-label-caps text-slate-400 mb-1">SKU: KX-8090-DP</p>
+<h4 class="font-headline-sm text-lg mb-2">Deep Rim Cereal Bowl</h4>
+<div class="flex justify-between items-center mt-6">
+<span class="font-label-caps text-slate-900">MOQ: 1000 PCS</span>
+<button class="text-primary font-label-caps underline hover:text-slate-600 transition-colors">Inquire Now</button>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="bg-white border border-slate-200 group">
+<div class="aspect-[4/5] overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Modern melamine dinnerware set" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDigmUqYCMGstb0xgNe6oAmX10CnPEw7iIF8qT_D5hUIw0-xoqBkg1iR77NSKvPfU2FWtHz4R8IZl4DAByOK0yvB9pVNkdo8iWcjlU3IofWIHQkRjXB1c7drtBUUkXk_NU3j3uF6SMMPqWIWvDreGCv57DHPp-M9KcLXtbAkf-TrtGsvSKke0s3-GXPLyFCG_QChqRiUtnfDJ0WEtvu5nApNMoqmLc-WKCiWhVt6OLoKjUpUNzBjTZ6OJCi2IlMQoyLhmqthdD-aho"/>
+</div>
+<div class="p-6">
+<p class="font-label-caps text-slate-400 mb-1">SKU: KX-3001-S</p>
+<h4 class="font-headline-sm text-lg mb-2">Hospitality Starter Set</h4>
+<div class="flex justify-between items-center mt-6">
+<span class="font-label-caps text-slate-900">MOQ: 200 SETS</span>
+<button class="text-primary font-label-caps underline hover:text-slate-600 transition-colors">Inquire Now</button>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="bg-white border border-slate-200 group">
+<div class="aspect-[4/5] overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Matte black melamine dinner plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9DO_6ctao5gv7fgExGATXtt848NyxIZrcPQ6feJ0V899BRZed5fR66668Fm1tSMH4_ExbJMJ2rNmpsdJLh8IJbPqvm08xzOsoP8gWuWN9qj9p1JFZUhGP7M7pKhBOLihgnze5wKZ5jWipa4ni8iszbwKwuWkOw5TSgaZMBaJ5txeV2Im_4qeoMQI0_TJjJnTMyaqYWRUt0MHB5gCIvAVgcL-gPr46C_3PJh8SpsAnFtorDvE9fdKCkk7hXkCVEZ7wo40x7NTB22E"/>
+</div>
+<div class="p-6">
+<p class="font-label-caps text-slate-400 mb-1">SKU: KX-9045-BLK</p>
+<h4 class="font-headline-sm text-lg mb-2">Matte Black Bistro Plate</h4>
+<div class="flex justify-between items-center mt-6">
+<span class="font-label-caps text-slate-900">MOQ: 800 PCS</span>
+<button class="text-primary font-label-caps underline hover:text-slate-600 transition-colors">Inquire Now</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Industrial Excellence (Preserving system tokens) -->
+<section class="py-xl max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="font-display-lg text-headline-md text-slate-900 mb-4">Industrial Excellence</h2>
+<div class="w-20 h-1 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-slate-100 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-slate-900 text-3xl" data-icon="new_releases">new_releases</span>
+</div>
+<h3 class="font-headline-sm text-lg mb-3">Extreme Durability</h3>
+<p class="font-body-md text-slate-500 text-sm">Drop-resistant design, 5x stronger than ceramic for lower replacement costs.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-slate-100 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-slate-900 text-3xl" data-icon="thermostat">thermostat</span>
+</div>
+<h3 class="font-headline-sm text-lg mb-3">Temperature Resistant</h3>
+<p class="font-body-md text-slate-500 text-sm">Maintains structural integrity from -30℃ to 120℃ without leaching or deformation.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-slate-100 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-slate-900 text-3xl" data-icon="verified_user">verified_user</span>
+</div>
+<h3 class="font-headline-sm text-lg mb-3">Certified Safe</h3>
+<p class="font-body-md text-slate-500 text-sm">Strictly FDA/EEC/EN71 food-safe compliant with regular third-party audits.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-slate-100 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-slate-900 text-3xl" data-icon="cleaning_services">cleaning_services</span>
+</div>
+<h3 class="font-headline-sm text-lg mb-3">Easy Maintenance</h3>
+<p class="font-body-md text-slate-500 text-sm">High-density surface is dishwasher safe and stain-resistant for commercial cleaning.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-primary text-white py-xl">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row items-center justify-between">
+<div class="mb-8 md:mb-0">
+<h2 class="font-display-lg text-headline-md mb-2">Ready to Upgrade Your Inventory?</h2>
+<p class="text-slate-400 font-body-lg">Request a custom quote for bulk orders and international shipping.</p>
+</div>
+<div class="flex space-x-4">
+<button class="bg-white text-primary px-10 py-5 font-display-lg text-xs font-bold uppercase tracking-widest hover:bg-slate-100 transition-all">
+                        Request Quote
+                    </button>
+<button class="border border-white text-white px-10 py-5 font-display-lg text-xs font-bold uppercase tracking-widest hover:bg-white/10 transition-all">
+                        Download Catalog
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 py-16 max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-lg font-bold text-slate-900 mb-6 uppercase">SONGLIN MELAMINEWARE</div>
+<p class="text-slate-500 text-sm leading-relaxed">
+                    Leading industrial manufacturer of high-density melamine tableware for global wholesale and hospitality distribution.
+                </p>
+</div>
+<div>
+<h4 class="font-label-caps text-slate-900 mb-6">Product Support</h4>
+<ul class="space-y-4">
+<li class=""><a class="text-slate-600 text-sm hover:text-slate-900 underline transition-colors" href="#">Technical Specs</a></li>
+<li class=""><a class="text-slate-600 text-sm hover:text-slate-900 underline transition-colors" href="#">MOQ Policy</a></li>
+<li class=""><a class="text-slate-600 text-sm hover:text-slate-900 underline transition-colors" href="#">Compliance Docs</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-slate-900 mb-6">Company</h4>
+<ul class="space-y-4">
+<li class=""><a class="text-slate-600 text-sm hover:text-slate-900 underline transition-colors" href="#">About Factory</a></li>
+<li class=""><a class="text-slate-600 text-sm hover:text-slate-900 underline transition-colors" href="#">Export Map</a></li>
+<li class=""><a class="text-slate-600 text-sm hover:text-slate-900 underline transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-slate-900 mb-6">Global Sales</h4>
+<div class="flex space-x-4 mb-6">
+<span class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer" data-icon="mail">mail</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer" data-icon="phone">phone</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer" data-icon="location_on">location_on</span>
+</div>
+<p class="text-[10px] text-slate-400 uppercase tracking-tighter">Certified to international food safety standards</p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
+<div class="">© 2024 SONGLIN MELAMINEWARE Industrial Co. FDA &amp; EEC Certified.</div>
+<div class="flex space-x-6 mt-4 md:mt-0">
+<a class="hover:text-slate-900" href="#">Privacy Policy</a>
+<a class="hover:text-slate-900" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>

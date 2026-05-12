@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="light" data-com-igenflow-frame-id="sYHdhXyfGw5snP6lqdcq" data-site-language="zh-CN" data-site-mode="cn" lang="en" style="--theme-primary: #4538e7; --theme-primary-hover: #3e32d0; --theme-primary-active: #392ebd; --theme-primary-linear: linear-gradient(to right, #6358eb, #3f34d5); --theme-primary-soft-bg: rgba(69, 56, 231, 0.04); --theme-primary-soft-bg-strong: rgba(69, 56, 231, 0.08); --theme-primary-border: rgba(69, 56, 231, 0.22); --theme-primary-border-strong: rgba(69, 56, 231, 0.38); --theme-primary-shadow-rgb: 69, 56, 231; --theme-primary-bg-text-hover: rgba(69, 56, 231, 0.12); --theme-home-title-color: linear-gradient(to right in oklab, #6a60ec 0%, #4538e7 52%, #392ebd 100%); --theme-background-content: #ffffff; --theme-green: #35bd7c; --theme-green-linear: linear-gradient(to right, #00b09b, #96c93d); --theme-green-hover: #00b09b; --theme-green-active: #009688; --theme-green-dark: #1f7a55; --theme-green-dark-2: #176045; --theme-border-line-gray: #E8E6EA;"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#76777d",
+                        "primary-fixed": "#dae2fd",
+                        "surface-container-low": "#f6f3f5",
+                        "on-primary-container": "#7c839b",
+                        "on-surface-variant": "#45464d",
+                        "secondary-fixed-dim": "#79db8d",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#98805d",
+                        "secondary-fixed": "#95f8a7",
+                        "surface-container": "#f0edef",
+                        "on-background": "#1b1b1d",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#007233",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#271901",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "surface": "#fcf8fa",
+                        "primary-container": "#131b2e",
+                        "secondary": "#006d30",
+                        "surface-container-highest": "#e4e2e4",
+                        "on-tertiary-fixed": "#271901",
+                        "primary": "#000000",
+                        "tertiary": "#000000",
+                        "surface-variant": "#e4e2e4",
+                        "tertiary-fixed": "#fcdeb5",
+                        "inverse-surface": "#303032",
+                        "on-error": "#ffffff",
+                        "background": "#fcf8fa",
+                        "secondary-container": "#92f5a4",
+                        "surface-dim": "#dcd9db",
+                        "on-surface": "#1b1b1d",
+                        "on-secondary-fixed-variant": "#005323",
+                        "inverse-primary": "#bec6e0",
+                        "outline-variant": "#c6c6cd",
+                        "on-tertiary-fixed-variant": "#574425",
+                        "surface-container-high": "#eae7e9",
+                        "tertiary-fixed-dim": "#dec29a",
+                        "inverse-on-surface": "#f3f0f2",
+                        "on-secondary-fixed": "#00210a",
+                        "surface-bright": "#fcf8fa",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#565e74",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#131b2e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "4px",
+                        "gutter": "24px",
+                        "md": "24px",
+                        "xs": "8px",
+                        "sm": "16px",
+                        "lg": "48px",
+                        "xl": "80px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Work Sans"],
+                        "data-tabular": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Work Sans"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Work Sans"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "data-tabular": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["30px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- Top Navigation -->
+<header class="bg-white sticky top-0 z-50 border-b border-slate-200">
+<div class="flex justify-between items-center w-full px-8 h-20 max-w-7xl mx-auto">
+<div class="text-xl font-black tracking-tighter text-slate-900 uppercase">Songlin Melamineware</div>
+<nav class="hidden md:flex space-x-8">
+<a class="font-label-caps text-slate-900 border-b-2 border-slate-900 pb-1" href="#">PRODUCTS</a>
+<a class="font-label-caps text-slate-500 hover:text-slate-900 transition-all duration-200" href="#">CERTIFICATIONS</a>
+<a class="font-label-caps text-slate-500 hover:text-slate-900 transition-all duration-200" href="#">ABOUT US</a>
+<a class="font-label-caps text-slate-500 hover:text-slate-900 transition-all duration-200" href="#">CONTACT US</a>
+</nav>
+<div class="flex items-center space-x-6">
+<span class="material-symbols-outlined text-slate-900 cursor-pointer hover:bg-slate-50 p-2 transition-all" data-icon="search">search</span>
+<span class="material-symbols-outlined text-slate-900 cursor-pointer hover:bg-slate-50 p-2 transition-all" data-icon="language">language</span>
+<button class="bg-primary text-white px-6 py-3 text-xs font-semibold uppercase tracking-wider active:scale-95 transition-transform font-label-caps">SEND INQUIRY</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-8 py-12">
+<!-- Breadcrumbs -->
+<nav class="flex mb-8 text-xs font-label-caps text-slate-400 space-x-2">
+<a class="hover:text-primary" href="#">HOME</a>
+<span>/</span>
+<a class="hover:text-primary" href="#">PRODUCTS</a>
+<span>/</span>
+<a class="hover:text-primary" href="#">BOWLS</a>
+<span>/</span>
+<span class="text-slate-900">SX-8090-DP</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<!-- Left Side: Image Gallery -->
+<div class="space-y-4">
+<div class="aspect-square bg-white border border-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="High-resolution photograph of a deep melamine serving bowl with a glossy porcelain-like texture. Deep Rim Cereal Bowl model SX-8090-DP." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPSHaO_tx_nJwPW8aRQS6ay91CkF7bq8yvPdGXv6qLClI0r9i9eLllZNVU9xJJHmtMvL73s1ssTYZjmzdb99HCso5nC4iBJq4D3XhA4Mqb3YCiwiyr_uvV0ltkfD7Aw6xSO4Xf7DNUfUF_Oty0iYRWIzM9yZG-BLKmqLQD2K8mzB4Phu_kDyjBbXe-K4pzR9E8Jw21IhVdI-1B_cUjw4V18dRShjiN5K9hgY1_WpQ-IZAWhN-k0v3BQeZ65nx03WxIbyBX6e-6mEU"/>
+</div>
+<div class="grid grid-cols-4 gap-4">
+<div class="aspect-square border-2 border-primary overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPSHaO_tx_nJwPW8aRQS6ay91CkF7bq8yvPdGXv6qLClI0r9i9eLllZNVU9xJJHmtMvL73s1ssTYZjmzdb99HCso5nC4iBJq4D3XhA4Mqb3YCiwiyr_uvV0ltkfD7Aw6xSO4Xf7DNUfUF_Oty0iYRWIzM9yZG-BLKmqLQD2K8mzB4Phu_kDyjBbXe-K4pzR9E8Jw21IhVdI-1B_cUjw4V18dRShjiN5K9hgY1_WpQ-IZAWhN-k0v3BQeZ65nx03WxIbyBX6e-6mEU"/>
+</div>
+<div class="aspect-square border border-slate-200 overflow-hidden cursor-pointer opacity-60 hover:opacity-100 transition-opacity">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEGAMUdVTmO3C1AzqkwvYEDfE4atuxKehGDOXGZ6Hf9UMen24hnT0TgOn6VT5yXMPu_Fv7FHg_I0F6PZ-q3mQX_Uvil9NVHtpahB505yNMhhUNroT5L2DnfhfK1Jvk_RbmTt-DuCjGgtxuMdgtJc8WsDpZDfRPgtOSo3vRBb1dx5ABNhLy3F_j6tR3D2vRWsRv8tjm69GJyhCZ49SOz3gyydQ9CwV7vonzETZq_a2m5eU3gVz-eX43x4WlM5JpGJjcycrJWyW3Jm8"/>
+</div>
+<div class="aspect-square border border-slate-200 overflow-hidden cursor-pointer opacity-60 hover:opacity-100 transition-opacity">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDigmUqYCMGstb0xgNe6oAmX10CnPEw7iIF8qT_D5hUIw0-xoqBkg1iR77NSKvPfU2FWtHz4R8IZl4DAByOK0yvB9pVNkdo8iWcjlU3IofWIHQkRjXB1c7drtBUUkXk_NU3j3uF6SMMPqWIWvDreGCv57DHPp-M9KcLXtbAkf-TrtGsvSKke0s3-GXPLyFCG_QChqRiUtnfDJ0WEtvu5nApNMoqmLc-WKCiWhVt6OLoKjUpUNzBjTZ6OJCi2IlMQoyLhmqthdD-aho"/>
+</div>
+<div class="aspect-square border border-slate-200 overflow-hidden flex items-center justify-center bg-slate-50 cursor-pointer opacity-60 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-slate-400">play_circle</span>
+</div>
+</div>
+</div>
+<!-- Right Side: Product Details & Specs -->
+<div class="flex flex-col">
+<div class="mb-8">
+<h1 class="font-display-lg text-headline-md text-slate-900 mb-2">Deep Rim Cereal Bowl</h1>
+<p class="font-label-caps text-slate-500 tracking-wider">Model: SX-8090-DP</p>
+</div>
+<!-- Product Specifications Section -->
+<section class="mb-10">
+<h2 class="font-label-caps text-slate-900 border-b border-slate-200 pb-3 mb-6 flex items-center">
+<span class="material-symbols-outlined mr-2 text-xl" data-icon="list_alt">list_alt</span>
+                        PRODUCT SPECIFICATIONS
+                    </h2>
+<div class="grid grid-cols-1 gap-y-4">
+<div class="flex justify-between border-b border-slate-100 pb-2">
+<span class="text-slate-500 font-body-md">Model Number</span>
+<span class="text-slate-900 font-semibold">SX-8090-DP</span>
+</div>
+<div class="flex justify-between border-b border-slate-100 pb-2">
+<span class="text-slate-500 font-body-md">Size</span>
+<span class="text-slate-900 font-semibold">180mm x 65mm (7" x 2.5")</span>
+</div>
+<div class="flex justify-between border-b border-slate-100 pb-2">
+<span class="text-slate-500 font-body-md">Weight</span>
+<span class="text-slate-900 font-semibold">245g</span>
+</div>
+<div class="flex justify-between border-b border-slate-100 pb-2">
+<span class="text-slate-500 font-body-md">Material</span>
+<span class="text-slate-900 font-semibold">100% Food-Grade Melamine</span>
+</div>
+<div class="flex justify-between border-b border-slate-100 pb-2">
+<span class="text-slate-500 font-body-md">Certifications</span>
+<span class="text-slate-900 font-semibold">FDA, EEC, EN71</span>
+</div>
+<div class="flex justify-between border-b border-slate-100 pb-2">
+<span class="text-slate-500 font-body-md">MOQ</span>
+<span class="text-slate-900 font-semibold">500 pcs</span>
+</div>
+<div class="flex justify-between items-start pt-2">
+<span class="text-slate-500 font-body-md">Customization</span>
+<span class="text-slate-900 font-semibold text-right">Logo printing, color matching,<br/>custom packaging available</span>
+</div>
+</div>
+</section>
+<!-- Custom Service Section -->
+<section class="bg-slate-50 p-6 mb-8 border border-slate-200">
+<h2 class="font-label-caps text-slate-900 mb-4 flex items-center">
+<span class="material-symbols-outlined mr-2 text-xl" data-icon="settings_suggest">settings_suggest</span>
+                        CUSTOM SERVICE (OEM/ODM)
+                    </h2>
+<ul class="space-y-3">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary text-sm mr-2 mt-1" data-icon="check_circle">check_circle</span>
+<span class="text-slate-600 font-body-md"><strong class="text-slate-900">Rapid Prototyping:</strong> 7-day sampling service available for custom designs.</span>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary text-sm mr-2 mt-1" data-icon="check_circle">check_circle</span>
+<span class="text-slate-600 font-body-md"><strong class="text-slate-900">Custom Molds:</strong> Precision mold engineering to match your unique brand requirements.</span>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-secondary text-sm mr-2 mt-1" data-icon="check_circle">check_circle</span>
+<span class="text-slate-600 font-body-md"><strong class="text-slate-900">Full Branding:</strong> Tailored logo application and bespoke commercial packaging solutions.</span>
+</li>
+</ul>
+</section>
+<!-- Inquiry CTA -->
+<div class="mt-auto space-y-4">
+<button class="w-full bg-primary text-white py-5 font-display-lg text-sm font-bold uppercase tracking-widest hover:bg-slate-800 transition-all flex items-center justify-center">
+<span class="material-symbols-outlined mr-2" data-icon="mail">mail</span>
+                        SEND INQUIRY FOR BULK QUOTE
+                    </button>
+<button class="w-full border border-slate-200 text-slate-600 py-5 font-display-lg text-sm font-bold uppercase tracking-widest hover:bg-slate-50 transition-all flex items-center justify-center">
+<span class="material-symbols-outlined mr-2" data-icon="download">download</span>
+                        DOWNLOAD TECHNICAL SPEC SHEET
+                    </button>
+</div>
+</div>
+</div>
+<!-- Detailed Description -->
+<div class="mt-xl border-t border-slate-200 pt-16">
+<div class="max-w-3xl">
+<h3 class="font-display-lg text-headline-sm mb-6">Commercial Performance Features</h3>
+<p class="font-body-lg text-slate-600 mb-8 leading-relaxed">
+                    Designed specifically for high-traffic hospitality environments, the SX-8090-DP Deep Rim Cereal Bowl combines the aesthetic of fine bone china with the industrial resilience of high-density melamine. Its deep-well design is optimized for stackability and volume service, making it a preferred choice for hotel breakfast buffets and high-volume bistros.
+                </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex items-start">
+<div class="w-10 h-10 bg-slate-100 flex items-center justify-center flex-shrink-0 mr-4">
+<span class="material-symbols-outlined text-slate-900" data-icon="broken_image">broken_image</span>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-1">Impact Resistant</h4>
+<p class="text-slate-500 text-sm">Engineered to withstand daily drops and heavy handling without chipping.</p>
+</div>
+</div>
+<div class="flex items-start">
+<div class="w-10 h-10 bg-slate-100 flex items-center justify-center flex-shrink-0 mr-4">
+<span class="material-symbols-outlined text-slate-900" data-icon="dishwasher_gen">dishwasher_gen</span>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-1">Commercial Dishwasher Safe</h4>
+<p class="text-slate-500 text-sm">Resistant to high-heat cycles and industrial cleaning agents.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 py-16 max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-lg font-bold text-slate-900 mb-6 uppercase">Songlin Melamineware</div>
+<p class="text-slate-500 text-sm leading-relaxed">
+                    Leading industrial manufacturer of high-density melamine tableware for global wholesale and hospitality distribution.
+                </p>
+</div>
+<div>
+<h4 class="font-label-caps text-slate-900 mb-6">Product Support</h4>
+<ul class="space-y-4">
+<li class=""><a class="text-slate-600 text-sm hover:text-slate-900 underline transition-colors" href="#">Technical Specs</a></li>
+<li class=""><a class="text-slate-600 text-sm hover:text-slate-900 underline transition-colors" href="#">MOQ Policy</a></li>
+<li class=""><a class="text-slate-600 text-sm hover:text-slate-900 underline transition-colors" href="#">Compliance Docs</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-slate-900 mb-6">Company</h4>
+<ul class="space-y-4">
+<li class=""><a class="text-slate-600 text-sm hover:text-slate-900 underline transition-colors" href="#">About Factory</a></li>
+<li class=""><a class="text-slate-600 text-sm hover:text-slate-900 underline transition-colors" href="#">Export Map</a></li>
+<li class=""><a class="text-slate-600 text-sm hover:text-slate-900 underline transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-slate-900 mb-6">Global Sales</h4>
+<div class="flex space-x-4 mb-6">
+<span class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer" data-icon="mail">mail</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer" data-icon="phone">phone</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer" data-icon="location_on">location_on</span>
+</div>
+<p class="text-[10px] text-slate-400 uppercase tracking-tighter">Certified to international food safety standards</p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
+<div class="">© 2024 Songlin Melamineware Industrial Co. FDA &amp; EEC Certified.</div>
+<div class="flex space-x-6 mt-4 md:mt-0">
+<a class="hover:text-slate-900" href="#">Privacy Policy</a>
+<a class="hover:text-slate-900" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>

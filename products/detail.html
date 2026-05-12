@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Product Details | Songlin Melamineware</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#006d30',
+                        accent: '#10b981',
+                        slate: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                            500: '#64748b',
+                            600: '#475569',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        }
+                    },
+                    fontFamily: {
+                        'display': ['Work Sans', 'sans-serif'],
+                        'body': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-white font-body">
+    <!-- Navigation -->
+    <header class="bg-white sticky top-0 z-50 border-b border-slate-200">
+        <div class="flex justify-between items-center w-full px-8 h-20 max-w-7xl mx-auto">
+            <div class="text-xl font-black tracking-tighter text-slate-900 uppercase">SONGLIN MELAMINEWARE</div>
+            <nav class="hidden md:flex space-x-8">
+                <a class="font-bold text-xs text-slate-500 hover:text-slate-900 transition-colors tracking-wider"
+                    href="../index.html">HOME</a>
+                <a class="font-bold text-xs text-slate-500 hover:text-slate-900 transition-colors tracking-wider"
+                    href="index.html">PRODUCTS</a>
+                <a class="font-bold text-xs text-slate-500 hover:text-slate-900 transition-colors tracking-wider"
+                    href="../certifications/index.html">CERTIFICATIONS</a>
+                <a class="font-bold text-xs text-slate-500 hover:text-slate-900 transition-colors tracking-wider"
+                    href="../about/index.html">ABOUT US</a>
+                <a class="font-bold text-xs text-slate-500 hover:text-slate-900 transition-colors tracking-wider"
+                    href="../contact/index.html">CONTACT US</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <button
+                    class="bg-primary text-white px-6 py-3 font-bold text-xs tracking-widest hover:bg-slate-800 transition-colors">REQUEST
+                    QUOTE</button>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-7xl mx-auto px-8 py-16">
+        <!-- Breadcrumbs -->
+        <div class="flex items-center space-x-2 text-sm text-slate-500 mb-8">
+            <a href="../index.html" class="hover:text-primary transition-colors">HOME</a>
+            <span class="material-symbols-outlined text-xs">chevron_right</span>
+            <a href="index.html" class="hover:text-primary transition-colors">PRODUCTS</a>
+            <span class="material-symbols-outlined text-xs">chevron_right</span>
+            <span id="breadcrumbName">Product Details</span>
+        </div>
+        <!-- Product Details -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <!-- Image Gallery -->
+            <div class="space-y-6">
+                <div class="bg-slate-50 aspect-square p-8">
+                    <img id="mainImage" class="w-full h-full object-contain"
+                        src="../ilovepdf_pages-to-jpg/SL202509_page-0001.jpg"
+                        alt="Product image" />
+                </div>
+                <div class="grid grid-cols-4 gap-4">
+                    <div
+                        class="bg-slate-50 p-3 border border-slate-200 cursor-pointer hover:border-primary transition-colors">
+                        <img class="w-full aspect-square object-contain"
+                            src="../ilovepdf_pages-to-jpg/SL202509_page-0001.jpg"
+                            alt="Product view 1" />
+                    </div>
+                    <div
+                        class="bg-slate-50 p-3 border border-slate-200 cursor-pointer hover:border-primary transition-colors">
+                        <img class="w-full aspect-square object-contain"
+                            src="../ilovepdf_pages-to-jpg/SL202509_page-0002.jpg"
+                            alt="Product view 2" />
+                    </div>
+                    <div
+                        class="bg-slate-50 p-3 border border-slate-200 cursor-pointer hover:border-primary transition-colors">
+                        <img class="w-full aspect-square object-contain"
+                            src="../ilovepdf_pages-to-jpg/SL202509_page-0003.jpg"
+                            alt="Product view 3" />
+                    </div>
+                    <div
+                        class="bg-slate-50 p-3 border border-slate-200 cursor-pointer hover:border-primary transition-colors">
+                        <img class="w-full aspect-square object-contain"
+                            src="../ilovepdf_pages-to-jpg/SL202509_page-0004.jpg"
+                            alt="Product view 4" />
+                    </div>
+                </div>
+            </div>
+            <!-- Product Info -->
+            <div>
+                <div class="flex items-center space-x-2 mb-4">
+                    <span class="bg-secondary text-white px-3 py-1 text-[10px] font-bold tracking-widest">IN
+                        STOCK</span>
+                    <span class="bg-accent/10 text-accent px-3 py-1 text-[10px] font-bold tracking-widest">FDA
+                        CERTIFIED</span>
+                </div>
+                <h1 id="productTitle" class="text-3xl font-black text-slate-900 mb-4">PROFESSIONAL HOTEL GRADE PLATE</h1>
+                <p id="productInfo" class="text-slate-500 text-sm mb-8">SKU: SL-0001 | Category: Plates</p>
+                <!-- Features -->
+                <div class="grid grid-cols-2 gap-4 mb-8">
+                    <div class="bg-slate-50 p-4 border border-slate-200">
+                        <span class="material-symbols-outlined text-2xl text-primary">shield</span>
+                        <p class="font-bold text-sm mt-2">5x More Durable</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 border border-slate-200">
+                        <span class="material-symbols-outlined text-2xl text-primary">thermostat</span>
+                        <p class="font-bold text-sm mt-2">Heat Resistant</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 border border-slate-200">
+                        <span class="material-symbols-outlined text-2xl text-primary">check_circle</span>
+                        <p class="font-bold text-sm mt-2">Food Safe</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 border border-slate-200">
+                        <span class="material-symbols-outlined text-2xl text-primary">cleaning_services</span>
+                        <p class="font-bold text-sm mt-2">Dishwasher Safe</p>
+                    </div>
+                </div>
+                <!-- Specifications -->
+                <div class="border-t border-slate-200 pt-6 mb-8">
+                    <h3 class="font-bold text-sm text-slate-900 mb-4 tracking-wider">TECHNICAL SPECIFICATIONS</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span class="text-slate-500 text-sm">Material:</span>
+                            <span class="text-slate-900 font-bold text-sm">100% Melamine Formaldehyde Resin</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-500 text-sm">Category:</span>
+                            <span id="specCategory" class="text-slate-900 font-bold text-sm">Plates</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-500 text-sm">MOQ:</span>
+                            <span id="specMoq" class="text-slate-900 font-bold text-sm">500 pieces</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-500 text-sm">Temperature Range:</span>
+                            <span class="text-slate-900 font-bold text-sm">-30°C to 120°C</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Inquiry Button -->
+                <a href="../contact/index.html"
+                    class="bg-primary text-white w-full py-4 font-bold text-xs tracking-widest hover:bg-slate-800 transition-colors block text-center">REQUEST
+                    CUSTOM QUOTE</a>
+            </div>
+        </div>
+        <!-- Additional Info -->
+        <div class="mt-16">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-slate-50 p-6">
+                    <span class="material-symbols-outlined text-4xl text-primary mb-4">factory</span>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Direct Factory Pricing</h3>
+                    <p class="text-slate-500 text-sm">Cut out the middleman and get factory-direct pricing on bulk
+                        orders.</p>
+                </div>
+                <div class="bg-slate-50 p-6">
+                    <span class="material-symbols-outlined text-4xl text-primary mb-4">palette</span>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Custom Colors Available</h3>
+                    <p class="text-slate-500 text-sm">Match your brand identity with custom color options for large
+                        orders.</p>
+                </div>
+                <div class="bg-slate-50 p-6">
+                    <span class="material-symbols-outlined text-4xl text-primary mb-4">truck</span>
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Global Shipping</h3>
+                    <p class="text-slate-500 text-sm">Export to 80+ countries with our experienced logistics team.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-slate-100 py-16 mt-16">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div>
+                    <div class="text-xl font-black text-slate-900 mb-6">SONGLIN MELAMINEWARE</div>
+                    <p class="text-slate-600 text-sm">Leading industrial manufacturer since 2014. Exporting to 80+
+                        countries.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-xs text-slate-900 mb-6 tracking-wider">PRODUCTS</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html?category=plates" class="text-sm text-slate-600 hover:text-primary transition-colors">Plates</a></li>
+                        <li><a href="index.html?category=bowls" class="text-sm text-slate-600 hover:text-primary transition-colors">Bowls</a></li>
+                        <li><a href="index.html?category=cups" class="text-sm text-slate-600 hover:text-primary transition-colors">Cups & Mugs</a></li>
+                        <li><a href="index.html?category=utensils" class="text-sm text-slate-600 hover:text-primary transition-colors">Utensils</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-xs text-slate-900 mb-6 tracking-wider">COMPANY</h4>
+                    <ul class="space-y-3">
+                        <li><a href="../about/index.html" class="text-sm text-slate-600 hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="../certifications/index.html" class="text-sm text-slate-600 hover:text-primary transition-colors">Certifications</a></li>
+                        <li><a href="../contact/index.html" class="text-sm text-slate-600 hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-xs text-slate-900 mb-6 tracking-wider">CONTACT</h4>
+                    <p class="text-sm text-slate-600">No. 888, Industrial Zone<br />Quanzhou, Fujian<br />China 362000</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Product database
+        const productDatabase = [
+            { sku: 'SL-0001', name: 'Round Plate 9"', category: 'PLATES', moq: 500 },
+            { sku: 'SL-0002', name: 'Deep Bowl 6"', category: 'BOWLS', moq: 800 },
+            { sku: 'SL-0003', name: 'Square Plate 8"', category: 'PLATES', moq: 600 },
+            { sku: 'SL-0004', name: 'Shallow Bowl', category: 'BOWLS', moq: 700 },
+            { sku: 'SL-0005', name: 'Salad Bowl', category: 'BOWLS', moq: 500 },
+            { sku: 'SL-0006', name: 'Breakfast Set', category: 'SETS', moq: 200 },
+            { sku: 'SL-0007', name: 'Cake Plate', category: 'PLATES', moq: 400 },
+            { sku: 'SL-0008', name: 'Soup Bowl', category: 'BOWLS', moq: 900 },
+            { sku: 'SL-0009', name: 'Dinner Plate 10"', category: 'PLATES', moq: 500 },
+            { sku: 'SL-0010', name: 'Side Plate 7"', category: 'PLATES', moq: 700 },
+            { sku: 'SL-0011', name: 'Teacup Series', category: 'CUPS', moq: 1500 },
+            { sku: 'SL-0012', name: 'Spoon Series', category: 'UTENSILS', moq: 3000 },
+            { sku: 'SL-0013', name: 'Coffee Mug', category: 'CUPS', moq: 1200 },
+            { sku: 'SL-0014', name: 'Lunch Set', category: 'SETS', moq: 250 },
+            { sku: 'SL-0015', name: 'Cutlery Set', category: 'UTENSILS', moq: 800 },
+            { sku: 'SL-0016', name: 'Dinner Set 16pc', category: 'SETS', moq: 150 },
+            { sku: 'SL-0017', name: 'Banquet Platter', category: 'PLATES', moq: 300 },
+            { sku: 'SL-0018', name: 'Pasta Bowl', category: 'BOWLS', moq: 600 },
+            { sku: 'SL-0019', name: 'Steak Plate', category: 'PLATES', moq: 450 },
+            { sku: 'SL-0020', name: 'Rice Bowl', category: 'BOWLS', moq: 1000 },
+            { sku: 'SL-0021', name: 'Fork Set', category: 'UTENSILS', moq: 2500 },
+            { sku: 'SL-0022', name: 'Knife Set', category: 'UTENSILS', moq: 2000 },
+            { sku: 'SL-0023', name: 'Chopstick Set', category: 'UTENSILS', moq: 1800 },
+            { sku: 'SL-0024', name: 'Serving Bowl', category: 'BOWLS', moq: 400 },
+            { sku: 'SL-0025', name: 'Mixing Bowl', category: 'BOWLS', moq: 550 },
+            { sku: 'SL-0026', name: 'White Dinnerware', category: 'SETS', moq: 150 },
+            { sku: 'SL-0027', name: 'Black Dinnerware', category: 'SETS', moq: 150 },
+            { sku: 'SL-0028', name: 'Kids Tableware', category: 'KIDS', moq: 200 },
+            { sku: 'SL-0029', name: 'Noodle Bowl', category: 'BOWLS', moq: 750 },
+            { sku: 'SL-0030', name: 'Dessert Plate', category: 'PLATES', moq: 600 },
+            { sku: 'SL-0031', name: 'Deep Plate', category: 'PLATES', moq: 500 },
+            { sku: 'SL-0032', name: 'Round Bowl', category: 'BOWLS', moq: 650 },
+            { sku: 'SL-0033', name: 'Rectangular Plate', category: 'PLATES', moq: 450 },
+            { sku: 'SL-0034', name: 'Oval Plate', category: 'PLATES', moq: 400 },
+            { sku: 'SL-0035', name: 'Tumbler Cup', category: 'CUPS', moq: 1000 },
+            { sku: 'SL-0036', name: 'Serving Platter', category: 'PLATES', moq: 250 },
+            { sku: 'SL-0037', name: 'Mug with Handle', category: 'CUPS', moq: 900 },
+            { sku: 'SL-0038', name: 'Utensil Set', category: 'UTENSILS', moq: 600 },
+            { sku: 'SL-0039', name: 'Bread Plate', category: 'PLATES', moq: 800 },
+            { sku: 'SL-0040', name: 'Cereal Bowl', category: 'BOWLS', moq: 700 },
+            { sku: 'SL-0041', name: 'Sushi Plate', category: 'PLATES', moq: 500 },
+            { sku: 'SL-0042', name: 'Ramen Bowl', category: 'BOWLS', moq: 400 },
+            { sku: 'SL-0043', name: 'Dinnerware Set', category: 'SETS', moq: 120 },
+            { sku: 'SL-0044', name: 'Appetizer Plate', category: 'PLATES', moq: 600 },
+            { sku: 'SL-0045', name: 'Soup Cup', category: 'CUPS', moq: 1200 },
+            { sku: 'SL-0046', name: 'Ice Cream Bowl', category: 'BOWLS', moq: 800 },
+            { sku: 'SL-0047', name: 'Salad Plate', category: 'PLATES', moq: 550 },
+            { sku: 'SL-0048', name: 'Sauce Bowl', category: 'BOWLS', moq: 1500 },
+            { sku: 'SL-0049', name: 'Dipping Bowl', category: 'BOWLS', moq: 2000 },
+            { sku: 'SL-0050', name: 'Tea Set', category: 'SETS', moq: 180 },
+            { sku: 'SL-0051', name: 'BBQ Plate', category: 'PLATES', moq: 450 },
+            { sku: 'SL-0052', name: 'Pizza Plate', category: 'PLATES', moq: 300 },
+            { sku: 'SL-0053', name: 'Fruit Bowl', category: 'BOWLS', moq: 500 },
+            { sku: 'SL-0054', name: 'Vegetable Bowl', category: 'BOWLS', moq: 550 },
+            { sku: 'SL-0055', name: 'Drinking Cup', category: 'CUPS', moq: 1800 },
+            { sku: 'SL-0056', name: 'Beer Mug', category: 'CUPS', moq: 800 },
+            { sku: 'SL-0057', name: 'Wine Glass', category: 'CUPS', moq: 600 },
+            { sku: 'SL-0058', name: 'Water Pitcher', category: 'CUPS', moq: 300 },
+            { sku: 'SL-0059', name: 'Sugar Bowl', category: 'BOWLS', moq: 700 },
+            { sku: 'SL-0060', name: 'Salt & Pepper', category: 'UTENSILS', moq: 1000 },
+            { sku: 'SL-0061', name: 'Butter Dish', category: 'PLATES', moq: 500 },
+            { sku: 'SL-0062', name: 'Toast Rack', category: 'UTENSILS', moq: 400 },
+            { sku: 'SL-0063', name: 'Egg Cup', category: 'CUPS', moq: 1200 },
+            { sku: 'SL-0064', name: 'Coffee Set', category: 'SETS', moq: 150 },
+            { sku: 'SL-0065', name: 'Dinner Plate 12"', category: 'PLATES', moq: 350 },
+            { sku: 'SL-0066', name: 'Soup Tureen', category: 'BOWLS', moq: 200 },
+            { sku: 'SL-0067', name: 'Gravy Boat', category: 'CUPS', moq: 300 },
+            { sku: 'SL-0068', name: 'Creamer', category: 'CUPS', moq: 500 },
+            { sku: 'SL-0069', name: 'Teapot', category: 'CUPS', moq: 250 },
+            { sku: 'SL-0070', name: 'Serving Tray', category: 'PLATES', moq: 200 },
+            { sku: 'SL-0071', name: 'Buffet Set', category: 'SETS', moq: 100 },
+            { sku: 'SL-0072', name: 'Grill Plate', category: 'PLATES', moq: 400 },
+            { sku: 'SL-0073', name: 'Camping Set', category: 'SETS', moq: 150 },
+            { sku: 'SL-0074', name: 'Outdoor Set', category: 'SETS', moq: 120 },
+            { sku: 'SL-0075', name: 'Eco-Friendly Set', category: 'SETS', moq: 180 },
+            { sku: 'SL-0076', name: 'Premium Line', category: 'SETS', moq: 100 },
+            { sku: 'SL-0077', name: 'Classic Collection', category: 'SETS', moq: 120 }
+        ];
+
+        function getProductBySku(sku) {
+            return productDatabase.find(p => p.sku === sku);
+        }
+
+        function getUrlParam(name) {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get(name);
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const sku = getUrlParam('sku');
+            if (sku) {
+                const product = getProductBySku(sku);
+                if (product) {
+                    // Get the numeric part of SKU for image path
+                    const skuNum = parseInt(product.sku.split('-')[1]);
+                    const pageNum = String(skuNum).padStart(4, '0');
+                    const imagePath = '../ilovepdf_pages-to-jpg/SL202509_page-' + pageNum + '.jpg';
+                    
+                    // Update main image
+                    document.getElementById('mainImage').src = imagePath;
+                    document.getElementById('mainImage').alt = product.name;
+                    
+                    // Update thumbnail images (use same product image for all thumbnails)
+                    const thumbnails = document.querySelectorAll('.grid.grid-cols-4 img');
+                    thumbnails.forEach((img, index) => {
+                        let thumbNum = skuNum + index;
+                        if (thumbNum > 77) thumbNum = skuNum;
+                        img.src = '../ilovepdf_pages-to-jpg/SL202509_page-' + String(thumbNum).padStart(4, '0') + '.jpg';
+                    });
+                    
+                    // Update title and info
+                    document.getElementById('productTitle').textContent = product.name.toUpperCase();
+                    document.getElementById('breadcrumbName').textContent = product.name;
+                    document.getElementById('productInfo').textContent = 'SKU: ' + product.sku + ' | Category: ' + product.category;
+                    
+                    // Update specifications
+                    document.getElementById('specCategory').textContent = product.category;
+                    document.getElementById('specMoq').textContent = product.moq + ' pieces';
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
